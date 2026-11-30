@@ -1,7 +1,7 @@
 {
   "source": "sharesansar:sectorwise+today-share-price",
-  "updated_at": "2026-11-29T09:45:13Z",
-  "count": 487,
+  "updated_at": "2026-11-30T10:55:11Z",
+  "count": 488,
   "data": {
     "ACLBSL": "Microfinance",
     "ACLBSLP": "Promoter Shares",
@@ -272,6 +272,7 @@
     "NICAP": "Promoter Shares",
     "NICBF": "Mutual Funds",
     "NICD88": "Others",
+    "NICEF": "Others",
     "NICFC": "Others",
     "NICGF2": "Mutual Funds",
     "NICL": "Non-Life Insurance",
