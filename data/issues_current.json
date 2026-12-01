@@ -1,72 +1,61 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-01T07:56:56Z",
+  "updated_at": "2026-12-01T18:26:39Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - FOREIGN EMPLOYMENT)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "60000",
-      "applicants": "41516",
-      "appliedUnits": "607900",
-      "amount": "60790000",
+      "applicants": "48685",
+      "appliedUnits": "702030",
+      "amount": "70203000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-03",
-      "lastUpdate": "2026-12-01 09:15:08"
+      "lastUpdate": "2026-12-01 17:14:59"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "8",
-      "appliedUnits": "5160",
-      "amount": "516000",
+      "applicants": "35",
+      "appliedUnits": "21820",
+      "amount": "2182000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-11-30 17:15:23"
+      "lastUpdate": "2026-12-01 17:14:59"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "6",
-      "appliedUnits": "4180",
-      "amount": "418000",
+      "applicants": "29",
+      "appliedUnits": "19560",
+      "amount": "1956000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-01 09:15:08"
-    },
-    {
-      "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - FOREIGN EMPLOYMENT)",
-      "manager": "MUKTINATH CAPITAL LIMITED",
-      "units": "90000",
-      "applicants": "64448",
-      "appliedUnits": "1013730",
-      "amount": "101373000",
-      "openingDate": "2026-11-26",
-      "closingDate": "2026-12-01",
-      "lastUpdate": "2026-12-01 09:15:08"
+      "lastUpdate": "2026-12-01 17:14:59"
     },
     {
       "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
       "manager": "MUKTINATH CAPITAL LIMITED",
       "units": "800000",
-      "applicants": "2",
-      "appliedUnits": "1010",
-      "amount": "101000",
+      "applicants": "7",
+      "appliedUnits": "12010",
+      "amount": "1201000",
       "openingDate": "2026-11-26",
       "closingDate": "2026-12-10",
-      "lastUpdate": "2026-11-30 17:15:23"
+      "lastUpdate": "2026-12-01 17:14:59"
     },
     {
       "company": "Nabil Growth Fund - NABILGF (IPO - For General Public)",
       "manager": "NABIL INVESTMENT BANKING LIMITED",
       "units": "100000000",
-      "applicants": "30465",
-      "appliedUnits": "100741310",
-      "amount": "1007413100",
+      "applicants": "31613",
+      "appliedUnits": "102188460",
+      "amount": "1021884600",
       "openingDate": "2026-11-25",
       "closingDate": "2026-12-09",
-      "lastUpdate": "2026-12-01 09:15:08"
+      "lastUpdate": "2026-12-01 17:14:59"
     }
   ]
 }

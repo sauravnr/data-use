@@ -1242,7 +1242,7 @@
     ],
     "bondsAndDeb": [
       {
-        "symbol": "RBBLD89",
+        "symbol": "RBBD89",
         "company": "6% RBBL Debenture 2089",
         "units": "3000000",
         "price": "1000",
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-01T07:56:54Z"
+  "updated_at": "2026-12-01T18:26:37Z"
 }
