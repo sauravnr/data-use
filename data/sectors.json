@@ -1,7 +1,7 @@
 {
   "source": "sharesansar:sectorwise+today-share-price",
-  "updated_at": "2026-12-01T18:26:41Z",
-  "count": 489,
+  "updated_at": "2026-12-02T23:41:22Z",
+  "count": 490,
   "data": {
     "ACLBSL": "Microfinance",
     "ACLBSLP": "Promoter Shares",
@@ -341,6 +341,7 @@
     "RAWA": "Hydropower",
     "RBBD2088": "Others",
     "RBBD83": "Others",
+    "RBBD89": "Others",
     "RBBF40": "Mutual Funds",
     "RBCL": "Non-Life Insurance",
     "RBCLPO": "Promoter Shares",
