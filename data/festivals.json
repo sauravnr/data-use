@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-11-23",
+  "version": 14,
+  "updatedAt": "2026-12-02",
   "festivals": [
     {
       "bsYear": 2081,
@@ -10552,6 +10552,15 @@
       "type": "international",
       "holiday": false,
       "nameEn": "International Day for the Abolition of Slavery"
+    },
+    {
+      "bsYear": 2083,
+      "bsMonth": 8,
+      "bsDay": 17,
+      "name": "अन्तर्राष्ट्रिय अपाङ्गता दिवस (अपाङ्गता भएका व्यक्तिहरूलाई मात्र)",
+      "type": "international",
+      "holiday": true,
+      "nameEn": "International Day of Persons with Disabilities"
     },
     {
       "bsYear": 2083,
