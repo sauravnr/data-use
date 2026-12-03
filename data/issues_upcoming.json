@@ -743,7 +743,7 @@
         "units": "100000000",
         "price": "10",
         "openingDate": "2026-11-25",
-        "closingDate": "2026-12-09",
+        "closingDate": "2026-12-03",
         "status": "Open",
         "manager": "Nabil Investment Banking Limited"
       },
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-02T23:41:16Z"
+  "updated_at": "2026-12-03T05:41:59Z"
 }
