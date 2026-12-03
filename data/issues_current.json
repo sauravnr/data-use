@@ -1,61 +1,61 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-03T05:42:01Z",
+  "updated_at": "2026-12-03T12:05:05Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - FOREIGN EMPLOYMENT)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "60000",
-      "applicants": "62997",
-      "appliedUnits": "925570",
-      "amount": "92557000",
+      "applicants": "65089",
+      "appliedUnits": "948320",
+      "amount": "94832000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-03",
-      "lastUpdate": "2026-12-03 09:15:05"
+      "lastUpdate": "2026-12-03 17:15:21"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "69",
-      "appliedUnits": "42340",
-      "amount": "4234000",
+      "applicants": "124",
+      "appliedUnits": "69440",
+      "amount": "6944000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-03 09:15:05"
+      "lastUpdate": "2026-12-03 17:15:21"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "63",
-      "appliedUnits": "45110",
-      "amount": "4511000",
+      "applicants": "119",
+      "appliedUnits": "89710",
+      "amount": "8971000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-03 09:15:05"
+      "lastUpdate": "2026-12-03 17:15:21"
     },
     {
       "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
       "manager": "MUKTINATH CAPITAL LIMITED",
       "units": "800000",
       "applicants": "8",
-      "appliedUnits": "12410",
-      "amount": "1241000",
+      "appliedUnits": "13910",
+      "amount": "1391000",
       "openingDate": "2026-11-26",
       "closingDate": "2026-12-10",
-      "lastUpdate": "2026-12-03 09:15:05"
+      "lastUpdate": "2026-12-03 17:15:21"
     },
     {
       "company": "Nabil Growth Fund - NABILGF (IPO - For General Public)",
       "manager": "NABIL INVESTMENT BANKING LIMITED",
       "units": "100000000",
-      "applicants": "34830",
-      "appliedUnits": "118900890",
-      "amount": "1189008900",
+      "applicants": "36075",
+      "appliedUnits": "120596680",
+      "amount": "1205966800",
       "openingDate": "2026-11-25",
       "closingDate": "2026-12-03",
-      "lastUpdate": "2026-12-03 09:15:05"
+      "lastUpdate": "2026-12-03 17:15:21"
     }
   ]
 }
