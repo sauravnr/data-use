@@ -1,28 +1,39 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-04T02:45:54Z",
+  "updated_at": "2026-12-04T06:25:06Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "124",
-      "appliedUnits": "69440",
-      "amount": "6944000",
+      "applicants": "132",
+      "appliedUnits": "78140",
+      "amount": "7814000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-03 17:15:21"
+      "lastUpdate": "2026-12-04 09:15:00"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "119",
-      "appliedUnits": "89710",
-      "amount": "8971000",
+      "applicants": "123",
+      "appliedUnits": "94110",
+      "amount": "9411000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-03 17:15:21"
+      "lastUpdate": "2026-12-04 09:15:00"
+    },
+    {
+      "company": "Him Parbat Hydropower Limited - HPHL (IPO - For General Public)",
+      "manager": "CITIZENS CAPITAL LIMITED",
+      "units": "3464500",
+      "applicants": "23143",
+      "appliedUnits": "253050",
+      "amount": "25305000",
+      "openingDate": "2026-12-04",
+      "closingDate": "2026-12-09",
+      "lastUpdate": "2026-12-04 09:15:00"
     },
     {
       "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
