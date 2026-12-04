@@ -1,18 +1,7 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-03T12:05:05Z",
+  "updated_at": "2026-12-04T02:45:54Z",
   "data": [
-    {
-      "company": "Aashutosh Energy Limited - AEL (RESERVED - FOREIGN EMPLOYMENT)",
-      "manager": "NMB CAPITAL LIMITED",
-      "units": "60000",
-      "applicants": "65089",
-      "appliedUnits": "948320",
-      "amount": "94832000",
-      "openingDate": "2026-11-30",
-      "closingDate": "2026-12-03",
-      "lastUpdate": "2026-12-03 17:15:21"
-    },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
@@ -44,17 +33,6 @@
       "amount": "1391000",
       "openingDate": "2026-11-26",
       "closingDate": "2026-12-10",
-      "lastUpdate": "2026-12-03 17:15:21"
-    },
-    {
-      "company": "Nabil Growth Fund - NABILGF (IPO - For General Public)",
-      "manager": "NABIL INVESTMENT BANKING LIMITED",
-      "units": "100000000",
-      "applicants": "36075",
-      "appliedUnits": "120596680",
-      "amount": "1205966800",
-      "openingDate": "2026-11-25",
-      "closingDate": "2026-12-03",
       "lastUpdate": "2026-12-03 17:15:21"
     }
   ]
