@@ -1,50 +1,50 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-04T06:25:06Z",
+  "updated_at": "2026-12-04T16:28:15Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "132",
-      "appliedUnits": "78140",
-      "amount": "7814000",
+      "applicants": "201",
+      "appliedUnits": "141370",
+      "amount": "14137000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-04 09:15:00"
+      "lastUpdate": "2026-12-04 17:15:13"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "123",
-      "appliedUnits": "94110",
-      "amount": "9411000",
+      "applicants": "192",
+      "appliedUnits": "148010",
+      "amount": "14801000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-04 09:15:00"
+      "lastUpdate": "2026-12-04 17:15:13"
     },
     {
       "company": "Him Parbat Hydropower Limited - HPHL (IPO - For General Public)",
       "manager": "CITIZENS CAPITAL LIMITED",
       "units": "3464500",
-      "applicants": "23143",
-      "appliedUnits": "253050",
-      "amount": "25305000",
+      "applicants": "603403",
+      "appliedUnits": "7302250",
+      "amount": "730225000",
       "openingDate": "2026-12-04",
       "closingDate": "2026-12-09",
-      "lastUpdate": "2026-12-04 09:15:00"
+      "lastUpdate": "2026-12-04 17:15:13"
     },
     {
       "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (RESERVED - Project Affected Area)",
       "manager": "MUKTINATH CAPITAL LIMITED",
       "units": "800000",
-      "applicants": "8",
-      "appliedUnits": "13910",
-      "amount": "1391000",
+      "applicants": "21",
+      "appliedUnits": "31440",
+      "amount": "3144000",
       "openingDate": "2026-11-26",
       "closingDate": "2026-12-10",
-      "lastUpdate": "2026-12-03 17:15:21"
+      "lastUpdate": "2026-12-04 17:15:13"
     }
   ]
 }
