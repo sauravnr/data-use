@@ -1,13 +1,13 @@
 {
   "currency": "NPR",
   "rates": {
-    "fine_gold_per_tola": 257200,
-    "fine_gold_per_10g": 220511,
-    "silver_per_tola": 3395,
-    "silver_per_10g": 2911,
-    "tejabi_gold_per_tola": 256500,
-    "tejabi_gold_per_10g": 219911
+    "fine_gold_per_tola": 254500,
+    "fine_gold_per_10g": 218196,
+    "silver_per_tola": 3350,
+    "silver_per_10g": 2872,
+    "tejabi_gold_per_tola": 253800,
+    "tejabi_gold_per_10g": 217596
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-07T01:30:14Z"
+  "updated_at": "2026-12-07T10:35:33Z"
 }
