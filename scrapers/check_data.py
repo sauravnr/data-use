@@ -26,6 +26,7 @@ NO_VERSION = {
     'dhm.json', 'dhm_history.json', 'forex.json', 'fuel.json', 'gold_silver.json',
     'gold_silver_history.json', 'issues_current.json', 'issues_upcoming.json',
     'metar.json', 'sectors.json', 'vegetables.json', 'rashifal.json', 'weather.json',
+    'elevations.json', 'metno_highs.json', 'metno_state.json',
 }
 
 
@@ -60,7 +61,9 @@ def check(path):
     except (OSError, ValueError) as e:
         return [f'not valid JSON: {e}']
     problems = []
-    if name not in NO_VERSION and not name.startswith('weather'):
+    # data/weather/<city>.json are rewritten by scrapers/metno.py and carry no version.
+    in_weather = os.path.basename(os.path.dirname(os.path.normpath(path))) == 'weather'
+    if name not in NO_VERSION and not name.startswith('weather') and not in_weather:
         v = data.get('version') if isinstance(data, dict) else None
         if not isinstance(v, int) or isinstance(v, bool):
             problems.append('"version" must be a whole number')
