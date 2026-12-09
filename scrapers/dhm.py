@@ -245,21 +245,13 @@ def main():
     if not city_readings and not manual["stations"]:
         raise RuntimeError("DHM returned no usable data")
 
-    # Learned correction for the forecast daily highs (see high_correction.py).
+    # Learned correction for MET Norway's daily highs (see high_correction.py).
     # Never blocks the rest of the file: on any failure the last one is kept.
-    previous = (read_json_if_exists("dhm.json") or {}).get("high_correction")
-    correction = previous
     previous_met = (read_json_if_exists("dhm.json") or {}).get("high_correction_met")
     correction_met = previous_met
-    hist = None
     try:
         hist = high_correction.update_history(manual["issue_date"], manual["stations"])
-        correction = high_correction.compute(hist, APP_CITIES, previous)
-    except Exception as exc:
-        print(f"[dhm] high correction failed, keeping the last one: {exc}", flush=True)
-    try:
-        if hist is not None:
-            correction_met = high_correction.compute_met(hist, APP_CITIES, previous_met)
+        correction_met = high_correction.compute_met(hist, APP_CITIES, previous_met)
     except Exception as exc:
         print(f"[dhm] MET high correction failed, keeping the last one: {exc}", flush=True)
 
@@ -270,8 +262,7 @@ def main():
         "observations":  manual["stations"],
         "city_readings": city_readings,
         "bulletin":      bulletin,
-        "high_correction": correction,
-        # For 1.7.2+ (MET Norway forecasts); see high_correction.compute_met.
+        # For app 1.7.2+ (MET Norway forecasts); see high_correction.compute_met.
         "high_correction_met": correction_met,
     }
     write_json("dhm.json", payload)
