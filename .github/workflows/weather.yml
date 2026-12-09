@@ -1,12 +1,14 @@
 name: Scrape weather
 
-# Only DHM and METAR, every 30 minutes, kept apart from the price scrapers so
-# a slow price site can't delay the weather. GitHub runs scheduled jobs late
-# when it is busy, so real gaps are often longer than 30 minutes; the app
-# only trusts a station reading for 75 minutes and falls back to the model.
+# DHM, METAR and the MET Norway forecast, every 30 minutes, kept apart from
+# the price scrapers so a slow price site can't delay the weather. GitHub
+# runs scheduled jobs late or skips them when it is busy (in Dec 2026 this
+# ran only about twice a day at :00/:30), so it runs at :17 and :47, away
+# from the busiest times. The app picks the current hour from the forecast
+# file, so an older file still shows the right hour.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,6 +41,10 @@ jobs:
         timeout-minutes: 3
         run: python scrapers/dhm.py || true
 
+      - name: MET Norway forecast (per city)
+        timeout-minutes: 3
+        run: python scrapers/metno.py || true
+
       - name: Scrape METAR (Nepal airports)
         timeout-minutes: 2
         run: python scrapers/metar.py || true
@@ -50,7 +56,7 @@ jobs:
           set -e
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/dhm.json data/dhm_history.json data/metar.json
+          git add data/dhm.json data/dhm_history.json data/metar.json                   data/weather data/metno_highs.json data/metno_state.json data/elevations.json
           if git diff --cached --quiet; then
             echo "No changes — nothing to commit."
             exit 0

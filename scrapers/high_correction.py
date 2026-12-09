@@ -119,10 +119,8 @@ def compute(hist, app_cities, previous=None):
     national = statistics.median(station_bias.values())
 
     # City heights decide how close a station must be.
-    city_elev = fetch("https://api.open-meteo.com/v1/elevation?latitude="
-                      + ",".join(f"{lat:.4f}" for (_, lat, _) in app_cities)
-                      + "&longitude=" + ",".join(f"{lon:.4f}" for (_, _, lon) in app_cities)
-                      ).json()["elevation"]
+    from elevation import elevations
+    city_elev = [e or 0 for e in elevations([(lat, lon) for (_, lat, lon) in app_cities])]
 
     clamp = lambda v: round(min(CLAMP[1], max(CLAMP[0], v)), 1)
     cities, matched = {}, {}
@@ -135,6 +133,62 @@ def compute(hist, app_cities, previous=None):
         else:
             cities[cid] = clamp(national)
     print(f"[dhm] high correction: national {national:+.1f} °C from {len(station_bias)} stations, "
+          f"{len(days)} days; own station for {sorted(matched)}", flush=True)
+    return {
+        "last_day": days[-1],
+        "days": len(days),
+        "national": clamp(national),
+        "cities": cities,
+        "stations": {n: round(b, 1) for n, b in sorted(station_bias.items())},
+    }
+
+
+# ── MET Norway version (app 1.7.2 and later) ─────────────────────────────
+# Same idea, but compared with MET Norway's forecast highs, which metno.py
+# records for each city and DHM station before noon each day
+# (data/metno_highs.json, keys "city:<id>" and "station:<name>"). MET has no
+# archive to ask afterwards, so this starts once 5 days have been collected.
+# The Open-Meteo version above is for 1.7.1, which still reads Open-Meteo;
+# remove it (and its Open-Meteo calls) when the update with ads is released.
+MET_HIGHS_FILE = "metno_highs.json"
+
+
+def compute_met(hist, app_cities, previous=None):
+    """The `high_correction_met` block for dhm.json, or None if not enough data."""
+    from elevation import elevations
+
+    met = (read_json_if_exists(MET_HIGHS_FILE, {}) or {}).get("days", {})
+    days = [d for d in sorted(hist.get("days", {})) if d in met][-BIAS_DAYS:]
+    if len(days) < MIN_HISTORY_DAYS:
+        print(f"[dhm] MET high correction: only {len(days)} days with both, not published", flush=True)
+        return None
+    if previous and previous.get("last_day") == days[-1] and previous.get("days") == len(days):
+        return previous
+
+    coords = hist["stations"]
+    station_bias = {}
+    for n in coords:
+        errs = [hist["days"][d][n] - met[d]["station:" + n] for d in days
+                if hist["days"][d].get(n) is not None and met[d].get("station:" + n) is not None]
+        if len(errs) >= MIN_STATION_DAYS:
+            station_bias[n] = statistics.mean(errs)
+    if len(station_bias) < 5:
+        print(f"[dhm] MET high correction: only {len(station_bias)} stations usable, not published", flush=True)
+        return None
+    national = statistics.median(station_bias.values())
+
+    city_elev = elevations([(lat, lon) for (_, lat, lon) in app_cities])
+    clamp = lambda v: round(min(CLAMP[1], max(CLAMP[0], v)), 1)
+    cities, matched = {}, {}
+    for i, (cid, lat, lon) in enumerate(app_cities):
+        best = min(station_bias, key=lambda n: _km((lat, lon), coords[n]))
+        max_km = MOUNTAIN_MAX_KM if (city_elev[i] or 0) > MOUNTAIN_CITY_M else CITY_MAX_KM
+        if _km((lat, lon), coords[best]) <= max_km:
+            cities[cid] = clamp(station_bias[best])
+            matched[cid] = best
+        else:
+            cities[cid] = clamp(national)
+    print(f"[dhm] MET high correction: national {national:+.1f} °C from {len(station_bias)} stations, "
           f"{len(days)} days; own station for {sorted(matched)}", flush=True)
     return {
         "last_day": days[-1],

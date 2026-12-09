@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from common import fetch, now_iso, read_json_if_exists, write_json
 import high_correction
+from elevation import elevations
 
 BASE = "https://dhm.gov.np/mfd/api"
 
@@ -186,17 +187,12 @@ def add_temp_at_city(city_readings):
     cities = {cid: (lat, lon) for (cid, lat, lon) in APP_CITIES}
     lats = [cities[cid][0] for cid, _ in rows] + [r["station_lat"] for _, r in rows]
     lons = [cities[cid][1] for cid, _ in rows] + [r["station_lon"] for _, r in rows]
-    try:
-        res = fetch("https://api.open-meteo.com/v1/elevation?latitude="
-                    + ",".join(f"{x:.5f}" for x in lats)
-                    + "&longitude=" + ",".join(f"{x:.5f}" for x in lons))
-        elev = res.json()["elevation"]
-    except Exception as exc:
-        print(f"[dhm] elevation lookup failed, no city temps this run: {exc}", flush=True)
-        return
+    elev = elevations(list(zip(lats, lons)))
     n = len(rows)
     for i, (cid, r) in enumerate(rows):
         city_e, station_e = elev[i], elev[n + i]
+        if city_e is None or station_e is None:
+            continue
         r["city_elev_m"] = round(city_e)
         r["station_elev_m"] = round(station_e)
         d_e = station_e - city_e
@@ -253,11 +249,19 @@ def main():
     # Never blocks the rest of the file: on any failure the last one is kept.
     previous = (read_json_if_exists("dhm.json") or {}).get("high_correction")
     correction = previous
+    previous_met = (read_json_if_exists("dhm.json") or {}).get("high_correction_met")
+    correction_met = previous_met
+    hist = None
     try:
         hist = high_correction.update_history(manual["issue_date"], manual["stations"])
         correction = high_correction.compute(hist, APP_CITIES, previous)
     except Exception as exc:
         print(f"[dhm] high correction failed, keeping the last one: {exc}", flush=True)
+    try:
+        if hist is not None:
+            correction_met = high_correction.compute_met(hist, APP_CITIES, previous_met)
+    except Exception as exc:
+        print(f"[dhm] MET high correction failed, keeping the last one: {exc}", flush=True)
 
     payload = {
         "source":        "DHM Nepal",
@@ -267,6 +271,8 @@ def main():
         "city_readings": city_readings,
         "bulletin":      bulletin,
         "high_correction": correction,
+        # For 1.7.2+ (MET Norway forecasts); see high_correction.compute_met.
+        "high_correction_met": correction_met,
     }
     write_json("dhm.json", payload)
 
