@@ -1,6 +1,6 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-09T14:04:26Z",
+  "updated_at": "2026-12-10T00:23:37Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
@@ -22,17 +22,6 @@
       "amount": "46854000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-09 17:15:24"
-    },
-    {
-      "company": "Him Parbat Hydropower Limited - HPHL (IPO - For General Public)",
-      "manager": "CITIZENS CAPITAL LIMITED",
-      "units": "3464500",
-      "applicants": "2278875",
-      "appliedUnits": "25899820",
-      "amount": "2589982000",
-      "openingDate": "2026-12-04",
-      "closingDate": "2026-12-09",
       "lastUpdate": "2026-12-09 17:15:24"
     },
     {

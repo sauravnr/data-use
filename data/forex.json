@@ -1,6 +1,6 @@
 {
   "currency": "NPR",
-  "as_of_date": "2026-12-09",
+  "as_of_date": "2026-12-10",
   "rates": [
     {
       "iso3": "INR",
@@ -26,8 +26,8 @@
       "name_ne": "युरो",
       "country": "EU",
       "unit": 1,
-      "buy": 160.32,
-      "sell": 160.97
+      "buy": 160.59,
+      "sell": 161.24
     },
     {
       "iso3": "GBP",
@@ -35,8 +35,8 @@
       "name_ne": "बेलायती पाउण्ड",
       "country": "GB",
       "unit": 1,
-      "buy": 192.01,
-      "sell": 192.79
+      "buy": 192.45,
+      "sell": 193.23
     },
     {
       "iso3": "CHF",
@@ -44,8 +44,8 @@
       "name_ne": "स्विस फ्रांक",
       "country": "CH",
       "unit": 1,
-      "buy": 172.76,
-      "sell": 173.46
+      "buy": 172.88,
+      "sell": 173.58
     },
     {
       "iso3": "AUD",
@@ -53,8 +53,8 @@
       "name_ne": "अष्ट्रेलियन डलर",
       "country": "AU",
       "unit": 1,
-      "buy": 97.13,
-      "sell": 97.52
+      "buy": 97.34,
+      "sell": 97.73
     },
     {
       "iso3": "CAD",
@@ -62,8 +62,8 @@
       "name_ne": "क्यानेडियन डलर",
       "country": "CA",
       "unit": 1,
-      "buy": 103.64,
-      "sell": 104.06
+      "buy": 103.67,
+      "sell": 104.09
     },
     {
       "iso3": "SGD",
@@ -72,7 +72,7 @@
       "country": "SG",
       "unit": 1,
       "buy": 114.22,
-      "sell": 114.69
+      "sell": 114.68
     },
     {
       "iso3": "JPY",
@@ -80,8 +80,8 @@
       "name_ne": "जापानी येन",
       "country": "JP",
       "unit": 10,
-      "buy": 9.2,
-      "sell": 9.24
+      "buy": 9.17,
+      "sell": 9.2
     },
     {
       "iso3": "CNY",
@@ -98,8 +98,8 @@
       "name_ne": "साउदी रियाल",
       "country": "SA",
       "unit": 1,
-      "buy": 39.36,
-      "sell": 39.52
+      "buy": 39.35,
+      "sell": 39.51
     },
     {
       "iso3": "QAR",
@@ -107,8 +107,8 @@
       "name_ne": "कतारी रियाल",
       "country": "QA",
       "unit": 1,
-      "buy": 40.53,
-      "sell": 40.7
+      "buy": 40.56,
+      "sell": 40.73
     },
     {
       "iso3": "THB",
@@ -116,8 +116,8 @@
       "name_ne": "थाई बाहत",
       "country": "TH",
       "unit": 1,
-      "buy": 4.36,
-      "sell": 4.38
+      "buy": 4.35,
+      "sell": 4.37
     },
     {
       "iso3": "AED",
@@ -134,8 +134,8 @@
       "name_ne": "मलेसियन रिंगिट",
       "country": "MY",
       "unit": 1,
-      "buy": 35.67,
-      "sell": 35.81
+      "buy": 35.75,
+      "sell": 35.89
     },
     {
       "iso3": "KRW",
@@ -152,8 +152,8 @@
       "name_ne": "स्विडिश क्रोनर",
       "country": "SE",
       "unit": 1,
-      "buy": 14.26,
-      "sell": 14.32
+      "buy": 14.28,
+      "sell": 14.34
     },
     {
       "iso3": "DKK",
@@ -161,8 +161,8 @@
       "name_ne": "डेनिस क्रोनर",
       "country": "DK",
       "unit": 1,
-      "buy": 21.45,
-      "sell": 21.54
+      "buy": 21.49,
+      "sell": 21.57
     },
     {
       "iso3": "HKD",
@@ -188,8 +188,8 @@
       "name_ne": "बहरेनी दिनार",
       "country": "BH",
       "unit": 1,
-      "buy": 391.88,
-      "sell": 393.48
+      "buy": 391.91,
+      "sell": 393.5
     },
     {
       "iso3": "OMR",
@@ -202,5 +202,5 @@
     }
   ],
   "source": "NRB",
-  "updated_at": "2026-12-09T14:04:22Z"
+  "updated_at": "2026-12-10T00:23:33Z"
 }
