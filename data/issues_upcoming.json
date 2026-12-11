@@ -1006,7 +1006,7 @@
         "price": "100",
         "openingDate": "2026-11-26",
         "closingDate": "2026-12-10",
-        "status": "Open",
+        "status": "Closed",
         "manager": "Muktinath Capital Limited"
       },
       {
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-10T21:27:42Z"
+  "updated_at": "2026-12-11T02:55:46Z"
 }
