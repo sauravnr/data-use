@@ -1,28 +1,28 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-11T02:55:48Z",
+  "updated_at": "2026-12-11T11:12:33Z",
   "data": [
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "901",
-      "appliedUnits": "515030",
-      "amount": "51503000",
+      "applicants": "924",
+      "appliedUnits": "526870",
+      "amount": "52687000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-10 17:15:30"
+      "lastUpdate": "2026-12-11 09:15:06"
     },
     {
       "company": "Aashutosh Energy Limited - AEL (RESERVED - Project Severely Affected Area)",
       "manager": "NMB CAPITAL LIMITED",
       "units": "300000",
-      "applicants": "907",
-      "appliedUnits": "662200",
-      "amount": "66220000",
+      "applicants": "923",
+      "appliedUnits": "668680",
+      "amount": "66868000",
       "openingDate": "2026-11-30",
       "closingDate": "2026-12-14",
-      "lastUpdate": "2026-12-10 17:15:30"
+      "lastUpdate": "2026-12-11 09:15:06"
     }
   ]
 }
