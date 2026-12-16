@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-16",
   "stations": [
     {
@@ -80,7 +80,7 @@
         "music"
       ],
       "stream": "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/hits-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/hits-fm.webp",
       "website": "hitsfm.com.np",
       "codec": "mp3",
       "place": [
@@ -98,7 +98,7 @@
         "music"
       ],
       "stream": "http://streaming.softnep.net:8037/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/capital-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/capital-fm.webp",
       "website": "cfmonair.com",
       "codec": "mp3",
       "place": [
@@ -116,7 +116,7 @@
         "regional"
       ],
       "stream": "http://kalika-stream.softnep.com:7740/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/kalika-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/kalika-fm.webp",
       "website": "kalikafm.com.np",
       "codec": "mp3",
       "place": [
@@ -133,7 +133,7 @@
         "music"
       ],
       "stream": "https://live.itech.host/himalayaradio",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-himalaya.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-himalaya.webp",
       "website": null,
       "codec": "mp3"
     },
@@ -164,7 +164,7 @@
         "regional"
       ],
       "stream": "http://live.itech.host:1110/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/naya-radio.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/naya-radio.webp",
       "website": "nayafm.com.np",
       "codec": "mp3",
       "place": [
@@ -194,7 +194,7 @@
         "news"
       ],
       "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/bbc-world-service.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/bbc-world-service.webp",
       "website": "bbc.co.uk",
       "place": [
         "अङ्ग्रेजीमा समाचार",
@@ -210,7 +210,7 @@
         "music"
       ],
       "stream": "https://stream.zeno.fm/fvrx47wpg0quv",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-audio.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-audio.webp",
       "website": null,
       "place": [
         "काठमाडौं",
@@ -226,7 +226,7 @@
         "music"
       ],
       "stream": "https://live.itech.host:8167/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/good-news-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/good-news-fm.webp",
       "website": "goodnewsfm.com.np",
       "alt": [
         "http://live.itechnepal.com:8162/stream"
@@ -245,7 +245,7 @@
         "music"
       ],
       "stream": "https://eu1.fastcast4u.com/proxy/radiosag?mp=/stream/1/",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-sagar.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-sagar.webp",
       "website": null,
       "codec": "mp3"
     },
@@ -259,7 +259,7 @@
         "regional"
       ],
       "stream": "https://streaming.softnep.net:10824/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/jayaprithvi-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/jayaprithvi-fm.webp",
       "website": "thejpdaily.com",
       "codec": "mp3",
       "place": [
@@ -391,7 +391,7 @@
         "news"
       ],
       "stream": "https://centova1.toofancom.com/proxy/trafficradio?mp=/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/metro-traffic-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/metro-traffic-fm.webp",
       "website": "traffic.nepalpolice.gov.np",
       "codec": "mp3",
       "place": [
@@ -424,7 +424,7 @@
         "music"
       ],
       "stream": "https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs3.aac",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/bfbs-gurkha.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/bfbs-gurkha.webp",
       "website": "radio.bfbs.com",
       "codec": "aac"
     },
@@ -462,7 +462,7 @@
         "regional"
       ],
       "stream": "https://shoutcast.prixa.live/annapurna",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/annapurna-nepal.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/annapurna-nepal.webp",
       "website": "radioannapurnanepal.com",
       "codec": "mp3",
       "place": [
@@ -480,7 +480,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8969/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-annapurna.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-annapurna.webp",
       "website": null,
       "codec": "mp3",
       "alt": [
@@ -501,7 +501,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8379/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/bhorukawa-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/bhorukawa-fm.webp",
       "website": "bhorukawafm.org.np",
       "codec": "mp3",
       "place": [
@@ -522,7 +522,7 @@
         "regional"
       ],
       "stream": "http://streaming.softnep.net:8143/;stream.nsv&type=mp3",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/bhojpuriya-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/bhojpuriya-fm.webp",
       "website": null,
       "codec": "mp3"
     },
@@ -536,7 +536,7 @@
         "regional"
       ],
       "stream": "https://onlineradio.websoftitnepal.com/8002/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/sky-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/sky-fm.webp",
       "website": "skyfm.com.np",
       "codec": "mp3",
       "place": [
@@ -554,7 +554,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8927/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-amargadhi.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-amargadhi.webp",
       "website": "radioamargadhi.org",
       "codec": "mp3",
       "place": [
@@ -575,7 +575,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9107/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/galyang-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/galyang-fm.webp",
       "website": "galyangfm.com",
       "codec": "mp3",
       "place": [
@@ -596,7 +596,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:4535/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/saptakoshi-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/saptakoshi-fm.webp",
       "website": "skonline.com.np",
       "codec": "mp3",
       "place": [
@@ -617,7 +617,7 @@
         "regional"
       ],
       "stream": "https://streaming.softnep.net:10874/;stream.nsv&type=mp3",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-rudraksha.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-rudraksha.webp",
       "website": "radiorudraksha.com.np",
       "codec": "mp3",
       "place": [
@@ -635,7 +635,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:3260/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-resunga.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-resunga.webp",
       "website": "radioresunga.com.np",
       "codec": "mp3",
       "place": [
@@ -674,7 +674,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9065/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-bheri.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-bheri.webp",
       "website": "radiobheri.com.np",
       "codec": "mp3",
       "place": [
@@ -716,7 +716,7 @@
         "regional"
       ],
       "stream": "https://onlineradio.websoftitnepal.com:7011/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/b-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/b-fm.webp",
       "website": "bfm912.com",
       "codec": "mp3",
       "place": [
@@ -734,7 +734,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8939/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-prakriti.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-prakriti.webp",
       "website": "radioprakriti.com",
       "codec": "mp3",
       "place": [
@@ -773,7 +773,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:3830/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-surkhet.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-surkhet.webp",
       "website": "radiosurkhet.org.np",
       "codec": "mp3",
       "place": [
@@ -791,7 +791,7 @@
         "regional"
       ],
       "stream": "http://streaming.softnep.net:8003/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/butwal-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/butwal-fm.webp",
       "website": "butwaldiary.com",
       "codec": "mp3",
       "place": [
@@ -809,7 +809,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9095/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-menchhyayem.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-menchhyayem.webp",
       "website": "mfm.com.np",
       "codec": "mp3",
       "alt": [
@@ -830,7 +830,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9035/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-belauri.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-belauri.webp",
       "website": "radiobelauri.org.np",
       "codec": "mp3",
       "alt": [
@@ -872,7 +872,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9358/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/buddha-awaaz.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/buddha-awaaz.webp",
       "website": "buddhaawaaz.com",
       "codec": "mp3",
       "place": [
@@ -893,7 +893,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8471/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/choice-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/choice-fm.webp",
       "website": "choicefm.org",
       "codec": "mp3",
       "alt": [
@@ -914,7 +914,7 @@
         "regional"
       ],
       "stream": "https://streaming.softnep.net:10984/;stream.nsv&type=mp3",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-makwanpur.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-makwanpur.webp",
       "website": "radiomakawanpur.com",
       "codec": "mp3",
       "place": [
@@ -953,7 +953,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9496/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-dhorbarahi.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-dhorbarahi.webp",
       "website": "radiodhorbarahi.com.np",
       "codec": "mp3",
       "alt": [
@@ -974,7 +974,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9425/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-sanobheri.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-sanobheri.webp",
       "website": "radiosanobheri.com",
       "codec": "mp3",
       "alt": [
@@ -995,7 +995,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9173/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-birat.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-birat.webp",
       "website": "radiobirat.com",
       "codec": "mp3",
       "alt": [
@@ -1057,7 +1057,7 @@
         "music"
       ],
       "stream": "http://streaming.webhostnepal.com:9888/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/nepaliko-radio.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/nepaliko-radio.webp",
       "website": "nepalikoradio.com.np",
       "codec": "mp3"
     },
@@ -1071,7 +1071,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:4675/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/nagarik-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/nagarik-fm.webp",
       "website": "nagarikfm.com.np",
       "codec": "mp3",
       "place": [
@@ -1106,7 +1106,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:4585/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/tilottama-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/tilottama-fm.webp",
       "website": "tilottamafm.com",
       "codec": "mp3",
       "place": [
@@ -1127,7 +1127,7 @@
         "regional"
       ],
       "stream": "http://live.itechnepal.com:9156/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-mukti.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-mukti.webp",
       "website": "radiomukti.org",
       "codec": "mp3",
       "place": [
@@ -1145,7 +1145,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8815/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-sunwal.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-sunwal.webp",
       "website": "radiosunwal.com.np",
       "codec": "mp3",
       "alt": [
@@ -1187,7 +1187,7 @@
         "regional"
       ],
       "stream": "http://live.itechnepal.com:8288/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/navajyoti-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/navajyoti-fm.webp",
       "website": "navajyotifm.com.np",
       "codec": "mp3"
     },
@@ -1222,7 +1222,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8839/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/dhurbatara-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/dhurbatara-fm.webp",
       "website": "dtfm.org",
       "codec": "mp3",
       "alt": [
@@ -1239,7 +1239,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9149/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-safalta.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-safalta.webp",
       "website": "radiosafalta.com",
       "codec": "mp3",
       "alt": [
@@ -1313,7 +1313,7 @@
         "regional"
       ],
       "stream": "https://onlineradio.websoftitnepal.com/8054/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/unique-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/unique-fm.webp",
       "website": "uniquefm.com.np",
       "codec": "mp3",
       "place": [
@@ -1331,7 +1331,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9017/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-taplejung.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-taplejung.webp",
       "website": "radiotaplejung.com",
       "codec": "mp3",
       "alt": [
@@ -1370,7 +1370,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:2880/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/itahari-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/itahari-fm.webp",
       "website": "itaharifm.com.np",
       "codec": "mp3",
       "place": [
@@ -1406,7 +1406,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9418/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/grace-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/grace-fm.webp",
       "website": "gracefm.com.np",
       "alt": [
         "http://live.itechnepal.com:9413/stream"
@@ -1426,7 +1426,7 @@
         "regional"
       ],
       "stream": "https://onlineradio.websoftitnepal.com/8032/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-makalu.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-makalu.webp",
       "website": "radiomakalu.com.np",
       "place": [
         "विराटनगर",
@@ -1460,7 +1460,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:3070/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/prime-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/prime-fm.webp",
       "website": "primefm.org.np",
       "place": [
         "मोरङ",
@@ -1511,7 +1511,7 @@
         "regional"
       ],
       "stream": "https://antares.dribbcast.com/proxy/radiopariwartan/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-pariwartan.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-pariwartan.webp",
       "website": "radiopariwartan.org.np",
       "place": [
         "सुनसरी",
@@ -1528,7 +1528,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9167/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/ganatantra-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/ganatantra-fm.webp",
       "website": "ganatantrafm.com.np",
       "alt": [
         "http://live.itechnepal.com:9162/stream"
@@ -1548,7 +1548,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8749/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/pathibhara-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/pathibhara-fm.webp",
       "website": "pathibharafm.org.np",
       "place": [
         "झापा",
@@ -1565,7 +1565,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:8945/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-tamor.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-tamor.webp",
       "website": "radiotamor.com",
       "alt": [
         "http://live.itechnepal.com:8940/stream"
@@ -1585,7 +1585,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9442/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/gunjan-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/gunjan-fm.webp",
       "website": "gunjanfm.com",
       "alt": [
         "http://live.itechnepal.com:9437/stream"
@@ -1605,7 +1605,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:4495/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-bhimeshwor.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-bhimeshwor.webp",
       "website": "radiobhimeshwor.com.np",
       "alt": [
         "http://live.itechnepal.com:4490/stream"
@@ -1679,7 +1679,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9454/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-dhading.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-dhading.webp",
       "website": "radiodhading.org",
       "place": [
         "धादिङ",
@@ -1713,7 +1713,7 @@
         "regional"
       ],
       "stream": "https://onlineradio.websoftitnepal.com/8094/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-nikash.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-nikash.webp",
       "website": "radionikash.com",
       "place": [
         "हेटौंडा",
@@ -1747,7 +1747,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:1730/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/darpan-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/darpan-fm.webp",
       "website": "darpanfm.com.np",
       "place": [
         "नवलपुर",
@@ -1764,7 +1764,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:1270/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-galkot.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-galkot.webp",
       "website": "galkotfm.com.np",
       "place": [
         "बागलुङ",
@@ -1801,7 +1801,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:4515/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-lumbini.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-lumbini.webp",
       "website": "radiolumbini.org",
       "alt": [
         "http://live.itechnepal.com:4510/stream"
@@ -1821,7 +1821,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9185/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-muktinath.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-muktinath.webp",
       "website": "radiomuktinath.org.np",
       "alt": [
         "http://live.itechnepal.com:9180/stream"
@@ -1841,7 +1841,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:3250/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-rapti.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/radio-rapti.webp",
       "website": "radiorapti.org.np",
       "alt": [
         "http://live.itechnepal.com:9036/stream"
@@ -1861,7 +1861,7 @@
         "regional"
       ],
       "stream": "http://live.itechnepal.com:9514/live",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/tikapur-fm.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/tikapur-fm.webp",
       "website": "tikapurfm.org",
       "alt": [
         "https://live.itech.host:9519/live"
