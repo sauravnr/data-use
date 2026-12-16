@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-16",
   "stations": [
     {
@@ -1092,7 +1092,7 @@
         "regional"
       ],
       "stream": "https://online.net.np/8040/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-harpal.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@534811a0/images/radios/radio-harpal.webp",
       "website": "radioharpal.com",
       "codec": "mp3"
     },
@@ -1292,7 +1292,7 @@
         "regional"
       ],
       "stream": "https://streaming.softnep.net:10981/;",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-madhyabindu.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@534811a0/images/radios/radio-madhyabindu.webp",
       "website": "madhyabindufm.org.np",
       "codec": "mp3",
       "alt": [
@@ -1659,7 +1659,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:1525/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-sindhuligadhi.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@534811a0/images/radios/radio-sindhuligadhi.webp",
       "website": "radiosindhuligadhi.com.np",
       "alt": [
         "http://live.itechnepal.com:1520/stream"
@@ -1781,7 +1781,7 @@
         "regional"
       ],
       "stream": "https://live.itech.host:9472/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-sarathi.webp",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@534811a0/images/radios/radio-sarathi.webp",
       "website": "radiosarathi.com.np",
       "alt": [
         "http://live.itechnepal.com:9467/stream"
