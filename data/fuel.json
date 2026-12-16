@@ -13,10 +13,32 @@
       "diesel": 200.0,
       "kerosene": 200.0,
       "jet_a1": 249.0,
-      "lpg": 2060.0
+      "lpg": 2060.0,
+      "changes": {
+        "petrol": {
+          "from": 197.0,
+          "date": "2026-08-06"
+        },
+        "diesel": {
+          "from": 195.0,
+          "date": "2026-08-06"
+        },
+        "kerosene": {
+          "from": 195.0,
+          "date": "2026-08-06"
+        },
+        "jet_a1": {
+          "from": 229.0,
+          "date": "2026-08-06"
+        },
+        "lpg": {
+          "from": 2160.0,
+          "date": "2026-07-01"
+        }
+      }
     },
     "terai": {
-      "label": "Terai (Biratnagar / Charali / Birgunj)",
+      "label": "Terai (Biratnagar / Birgunj / Nepalgunj / Dhangadi)",
       "cities": [
         "Charali, Biratnagar, Mahendranagar (Dhanusa), Birgunj, Amlekhjung, Bhalbari, Nepalgung, Dhangadi"
       ],
@@ -24,10 +46,32 @@
       "diesel": 197.5,
       "kerosene": 197.5,
       "jet_a1": 249.0,
-      "lpg": 2060.0
+      "lpg": 2060.0,
+      "changes": {
+        "petrol": {
+          "from": 194.5,
+          "date": "2026-08-03"
+        },
+        "diesel": {
+          "from": 192.5,
+          "date": "2026-08-03"
+        },
+        "kerosene": {
+          "from": 192.5,
+          "date": "2026-08-03"
+        },
+        "jet_a1": {
+          "from": 229.0,
+          "date": "2026-08-03"
+        },
+        "lpg": {
+          "from": 2160.0,
+          "date": "2026-07-01"
+        }
+      }
     },
     "surkhet": {
-      "label": "Surkhet / Dang / Nepalgunj",
+      "label": "Surkhet / Dang",
       "cities": [
         "Surkhet, Dang"
       ],
@@ -35,9 +79,31 @@
       "diesel": 199.0,
       "kerosene": 199.0,
       "jet_a1": 249.0,
-      "lpg": 2060.0
+      "lpg": 2060.0,
+      "changes": {
+        "petrol": {
+          "from": 196.0,
+          "date": "2026-08-03"
+        },
+        "diesel": {
+          "from": 194.0,
+          "date": "2026-08-03"
+        },
+        "kerosene": {
+          "from": 194.0,
+          "date": "2026-08-03"
+        },
+        "jet_a1": {
+          "from": 229.0,
+          "date": "2026-08-03"
+        },
+        "lpg": {
+          "from": 2160.0,
+          "date": "2026-07-01"
+        }
+      }
     }
   },
   "source": "NepaliPatro NOC API",
-  "updated_at": "2026-12-16T13:04:13Z"
+  "updated_at": "2026-12-16T17:16:48Z"
 }

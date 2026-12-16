@@ -10,11 +10,14 @@ import sys
 
 from bs4 import BeautifulSoup
 
-from common import fetch, run_with_fallback, write_json
+from datetime import datetime, timedelta, timezone
 
-# Kalimati lists commodity names in Nepali only. We translate the most common
-# items so the app can show English labels too. Unknown items fall through
-# with their Nepali name only — that's fine.
+from common import fetch, read_json_if_exists, run_with_fallback, write_json
+from vegetable_names import english_name, key_of, tidy_unit
+
+# Every known item has its own English name in vegetable_names.py. This shorter list is for a
+# new one the market adds: it finds the word for the vegetable, without the variety. Unknown
+# items fall through with their Nepali name only — that's fine.
 NEPALI_TO_ENGLISH = {
     "गोलभेडा": "Tomato",
     "आलु": "Potato",
@@ -70,7 +73,10 @@ def _num(s):
 
 
 def _translate(name_ne: str) -> str | None:
-    """Find the first dictionary key that appears in the Nepali commodity name."""
+    """The item's own English name, or the word for the vegetable in it."""
+    exact = english_name(name_ne)
+    if exact:
+        return exact
     for key, english in NEPALI_TO_ENGLISH.items():
         if key in name_ne:
             return english
@@ -107,7 +113,7 @@ def from_kalimati():
         items.append({
             "name_ne": name_ne,
             "name_en": _translate(name_ne),
-            "unit": unit,
+            "unit": tidy_unit(unit),
             "min": mn,
             "max": mx,
             "avg": avg,
@@ -124,10 +130,47 @@ def from_kalimati():
     }
 
 
+def nepal_date(iso=None):
+    """The date in Nepal, of now or of a UTC time like 2026-12-16T13:04:14Z."""
+    t = datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ") if iso else datetime.now(timezone.utc)
+    return (t + timedelta(hours=5, minutes=45)).strftime("%Y-%m-%d")
+
+
+def add_changes(payload, old, today):
+    """Give each item the average of the day before (`prev`), so the app can show what went
+    up or down.
+
+    The page is read several times a day and the market changes its list once a day, so the
+    same list keeps its earlier prices, and a list corrected during the day is still compared
+    with the day before.
+    """
+    now = {key_of(i["name_ne"]): i["avg"] for i in payload["items"]}
+    old_items = {key_of(i["name_ne"]): i for i in (old or {}).get("items") or []}
+    was = {k: i["avg"] for k, i in old_items.items()}
+    old_date = (old or {}).get("price_date") or (
+        nepal_date(old["updated_at"]) if (old or {}).get("updated_at") else None)
+
+    if not was or not old_date:
+        payload["price_date"], payload["prev_date"], prev = today, None, {}
+    elif now == was or old_date == today:
+        payload["price_date"], payload["prev_date"] = old_date, old.get("prev_date")
+        prev = {k: i["prev"] for k, i in old_items.items() if i.get("prev") is not None}
+    else:
+        payload["price_date"], payload["prev_date"], prev = today, old_date, was
+
+    for i in payload["items"]:
+        before = prev.get(key_of(i["name_ne"]))
+        if before is not None:
+            i["prev"] = before
+    return payload
+
+
 def main():
+    old = read_json_if_exists("vegetables.json")
     payload = run_with_fallback("vegetables", [
         ("Kalimati Market", from_kalimati),
     ])
+    add_changes(payload, old, nepal_date())
     write_json("vegetables.json", payload)
 
 

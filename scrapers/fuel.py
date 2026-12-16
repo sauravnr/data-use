@@ -12,7 +12,9 @@ import sys
 
 from bs4 import BeautifulSoup
 
-from common import fetch, run_with_fallback, write_json
+from datetime import datetime, timedelta, timezone
+
+from common import fetch, read_json_if_exists, run_with_fallback, write_json
 
 
 def _num(s):
@@ -55,10 +57,11 @@ def _zone_for_city(city: str):
     c = (city or "").lower()
     if any(x in c for x in ("kathmandu", "pokhara", "dipayal", "valley")):
         return ("kathmandu", "Kathmandu / Pokhara / Dipayal")
-    if any(x in c for x in ("biratnagar", "charali", "birgunj", "amlekhgunj", "janakpur")):
-        return ("terai", "Terai (Biratnagar / Charali / Birgunj)")
-    if any(x in c for x in ("surkhet", "dang", "nepalgunj")):
-        return ("surkhet", "Surkhet / Dang / Nepalgunj")
+    if any(x in c for x in ("biratnagar", "charali", "birgunj", "amlekhgunj", "janakpur",
+                            "nepalgunj", "nepalgung", "dhangadi")):
+        return ("terai", "Terai (Biratnagar / Birgunj / Nepalgunj / Dhangadi)")
+    if any(x in c for x in ("surkhet", "dang")):
+        return ("surkhet", "Surkhet / Dang")
     return None
 
 
@@ -200,7 +203,42 @@ def _detect_location(table, cells):
     return cells[0] if cells else None
 
 
+PRODUCTS = ("petrol", "diesel", "kerosene", "jet_a1", "lpg")
+
+
+def _days_between(a, b):
+    return (datetime.strptime(b, "%Y-%m-%d") - datetime.strptime(a, "%Y-%m-%d")).days
+
+
+def add_changes(payload, old, today):
+    """Keep, for every price, the one before it and the day it changed:
+    zone["changes"]["petrol"] = {"from": 197.0, "date": "2026-08-06"}.
+
+    A second correction within three days counts as the same change (the source fixes its
+    table in steps), and going back to the first price within that time is no change at all.
+    Prices from two different sources are not compared: one of them may be out of date.
+    """
+    same_source = (old or {}).get("source") == payload.get("source")
+    for zone_id, zone in payload["zones"].items():
+        before = ((old or {}).get("zones") or {}).get(zone_id) or {}
+        changes = dict(before.get("changes") or {})
+        for p in PRODUCTS:
+            new, was = zone.get(p), before.get(p)
+            if not same_source or new is None or was is None or new == was:
+                continue
+            last = changes.get(p)
+            if last and _days_between(last["date"], today) <= 3:
+                if last["from"] == new:
+                    changes.pop(p)
+            else:
+                changes[p] = {"from": was, "date": today}
+        if changes:
+            zone["changes"] = changes
+    return payload
+
+
 def main():
+    old = read_json_if_exists("fuel.json")
     payload = run_with_fallback(
         "fuel",
         [
@@ -208,6 +246,8 @@ def main():
             ("Nepal Oil Corporation", from_noc_html),
         ],
     )
+    today = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=45)).strftime("%Y-%m-%d")
+    add_changes(payload, old, today)
     write_json("fuel.json", payload)
 
 
