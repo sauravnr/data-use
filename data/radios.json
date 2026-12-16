@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-11-24",
+  "version": 5,
+  "updatedAt": "2026-12-16",
   "stations": [
     {
       "id": "radio-nepal",
@@ -11,10 +11,13 @@
         "news",
         "national"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/",
+      "stream": "http://stream1.radionepal.gov.np:8000/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/"
+      ]
     },
     {
       "id": "bbc-nepali",
@@ -41,7 +44,32 @@
       "stream": "https://radio-broadcast.ekantipur.com/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/kantipur-fm.webp",
       "website": "radiokantipur.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
+    },
+    {
+      "id": "ujyaalo-radio",
+      "name": "Ujyaalo Radio",
+      "nepali": "उज्यालो रेडियो",
+      "frequency": "90 MHz",
+      "tags": [
+        "news",
+        "national"
+      ],
+      "stream": "https://stream-286.surfernetwork.com/wtuvp08xq1duv",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/ujyaalo-radio.webp",
+      "website": "ujyaaloonline.com",
+      "alt": [
+        "https://stream.zeno.fm/wtuvp08xq1duv",
+        "http://stream.zenolive.com/wtuvp08xq1duv"
+      ],
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "hits-fm",
@@ -54,7 +82,11 @@
       "stream": "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/hits-fm.webp",
       "website": "hitsfm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "capital-fm",
@@ -68,7 +100,11 @@
       "stream": "http://streaming.softnep.net:8037/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/capital-fm.webp",
       "website": "cfmonair.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "kalika-fm",
@@ -82,7 +118,11 @@
       "stream": "http://kalika-stream.softnep.com:7740/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/kalika-fm.webp",
       "website": "kalikafm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "चितवन",
+        "Chitwan"
+      ]
     },
     {
       "id": "radio-himalaya",
@@ -108,7 +148,11 @@
       "stream": "https://streaming.softnep.net:10944/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/kool-fm.webp",
       "website": "kool903.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "naya-radio",
@@ -122,20 +166,11 @@
       "stream": "http://live.itech.host:1110/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/naya-radio.webp",
       "website": "nayafm.com.np",
-      "codec": "mp3"
-    },
-    {
-      "id": "swadesh-fm",
-      "name": "Swadesh FM",
-      "nepali": "स्वदेश एफएम",
-      "frequency": "93.2 MHz",
-      "tags": [
-        "news"
-      ],
-      "stream": "http://216.55.141.189:8653/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/swadesh-fm.webp",
-      "website": "swadeshfm.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "अर्घाखाँची",
+        "Arghakhanchi"
+      ]
     },
     {
       "id": "cin-khabar",
@@ -149,6 +184,57 @@
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/cin-khabar.webp",
       "website": "cinkhabar.com",
       "codec": "mp3"
+    },
+    {
+      "id": "bbc-world-service",
+      "name": "BBC World Service",
+      "nepali": "बीबीसी वर्ल्ड सर्भिस",
+      "frequency": "Online",
+      "tags": [
+        "news"
+      ],
+      "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/bbc-world-service.webp",
+      "website": "bbc.co.uk",
+      "place": [
+        "अङ्ग्रेजीमा समाचार",
+        "News in English"
+      ]
+    },
+    {
+      "id": "radio-audio",
+      "name": "Radio Audio",
+      "nepali": "रेडियो अडियो",
+      "frequency": "106.3 MHz",
+      "tags": [
+        "music"
+      ],
+      "stream": "https://stream.zeno.fm/fvrx47wpg0quv",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-audio.webp",
+      "website": null,
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
+    },
+    {
+      "id": "good-news-fm",
+      "name": "Good News FM",
+      "nepali": "गुड न्युज एफएम",
+      "frequency": "105.1 MHz",
+      "tags": [
+        "music"
+      ],
+      "stream": "https://live.itech.host:8167/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/good-news-fm.webp",
+      "website": "goodnewsfm.com.np",
+      "alt": [
+        "http://live.itechnepal.com:8162/stream"
+      ],
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "radio-sagar",
@@ -175,7 +261,11 @@
       "stream": "https://streaming.softnep.net:10824/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/jayaprithvi-fm.webp",
       "website": "thejpdaily.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "बझाङ",
+        "Bajhang"
+      ]
     },
     {
       "id": "thaha-sanchar",
@@ -199,10 +289,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh1",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh1",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-koshi.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh1"
+      ]
     },
     {
       "id": "radio-nepal-madhesh",
@@ -213,10 +306,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh2",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh2",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-madhesh.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh2"
+      ]
     },
     {
       "id": "radio-nepal-gandaki",
@@ -227,10 +323,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh4",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh4",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-gandaki.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh4"
+      ]
     },
     {
       "id": "radio-nepal-lumbini",
@@ -241,10 +340,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh5",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh5",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-lumbini.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh5"
+      ]
     },
     {
       "id": "radio-nepal-karnali",
@@ -255,10 +357,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh6",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh6",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-karnali.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh6"
+      ]
     },
     {
       "id": "radio-nepal-sudurpaschim",
@@ -269,10 +374,13 @@
         "news",
         "regional"
       ],
-      "stream": "https://stream1.radionepal.gov.np/live/?station=pradesh7",
+      "stream": "http://stream1.radionepal.gov.np:8000/pradesh7",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-nepal-sudurpaschim.webp",
       "website": "radionepal.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "https://stream1.radionepal.gov.np/live/?station=pradesh7"
+      ]
     },
     {
       "id": "metro-traffic-fm",
@@ -285,7 +393,11 @@
       "stream": "https://centova1.toofancom.com/proxy/trafficradio?mp=/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/metro-traffic-fm.webp",
       "website": "traffic.nepalpolice.gov.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "artha-sarokar",
@@ -295,10 +407,13 @@
       "tags": [
         "news"
       ],
-      "stream": "http://live.itech.host:2430/stream",
+      "stream": "https://live.itech.host:2430/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/artha-sarokar.webp",
       "website": "radio.arthasarokar.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itech.host:2430/stream"
+      ]
     },
     {
       "id": "bfbs-gurkha",
@@ -312,19 +427,6 @@
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/bfbs-gurkha.webp",
       "website": "radio.bfbs.com",
       "codec": "aac"
-    },
-    {
-      "id": "khozee-radio",
-      "name": "Khozee Radio",
-      "nepali": "खोजी रेडियो",
-      "frequency": "Online",
-      "tags": [
-        "music"
-      ],
-      "stream": "http://216.55.141.189:8060/stream/1/",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/khozee-radio.webp",
-      "website": null,
-      "codec": "mp3"
     },
     {
       "id": "nbc-fm-narwee",
@@ -362,7 +464,11 @@
       "stream": "https://shoutcast.prixa.live/annapurna",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/annapurna-nepal.webp",
       "website": "radioannapurnanepal.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "काठमाडौं",
+        "Kathmandu"
+      ]
     },
     {
       "id": "radio-annapurna",
@@ -373,10 +479,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8964/stream",
+      "stream": "https://live.itech.host:8969/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-annapurna.webp",
       "website": null,
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8964/stream"
+      ],
+      "place": [
+        "पोखरा",
+        "Pokhara"
+      ]
     },
     {
       "id": "bhorukawa-fm",
@@ -390,7 +503,14 @@
       "stream": "https://live.itech.host:8379/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/bhorukawa-fm.webp",
       "website": "bhorukawafm.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "सप्तरी",
+        "Saptari"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:8374/stream"
+      ]
     },
     {
       "id": "bhojpuriya-fm",
@@ -418,7 +538,11 @@
       "stream": "https://onlineradio.websoftitnepal.com/8002/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/sky-fm.webp",
       "website": "skyfm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "मोरङ",
+        "Morang"
+      ]
     },
     {
       "id": "radio-amargadhi",
@@ -432,7 +556,14 @@
       "stream": "https://live.itech.host:8927/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-amargadhi.webp",
       "website": "radioamargadhi.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "डडेल्धुरा",
+        "Dadeldhura"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:8922/stream"
+      ]
     },
     {
       "id": "galyang-fm",
@@ -446,7 +577,14 @@
       "stream": "https://live.itech.host:9107/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/galyang-fm.webp",
       "website": "galyangfm.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "स्याङ्जा",
+        "Syangja"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:9102/stream"
+      ]
     },
     {
       "id": "saptakoshi-fm",
@@ -460,7 +598,14 @@
       "stream": "https://live.itech.host:4535/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/saptakoshi-fm.webp",
       "website": "skonline.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "इटहरी",
+        "Itahari"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:4530/stream"
+      ]
     },
     {
       "id": "radio-rudraksha",
@@ -474,7 +619,11 @@
       "stream": "https://streaming.softnep.net:10874/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-rudraksha.webp",
       "website": "radiorudraksha.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "महोत्तरी",
+        "Mahottari"
+      ]
     },
     {
       "id": "radio-resunga",
@@ -488,7 +637,11 @@
       "stream": "https://live.itech.host:3260/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-resunga.webp",
       "website": "radioresunga.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "गुल्मी",
+        "Gulmi"
+      ]
     },
     {
       "id": "radio-syangja",
@@ -499,10 +652,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8886/stream",
+      "stream": "https://live.itech.host:8891/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-syangja.webp",
       "website": "radiosyangja.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8886/stream"
+      ],
+      "place": [
+        "स्याङ्जा",
+        "Syangja"
+      ]
     },
     {
       "id": "radio-bheri",
@@ -516,7 +676,14 @@
       "stream": "https://live.itech.host:9065/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-bheri.webp",
       "website": "radiobheri.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "सुर्खेत",
+        "Surkhet"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:9060/stream"
+      ]
     },
     {
       "id": "krishnasar-fm",
@@ -530,7 +697,14 @@
       "stream": "https://live.itech.host:8434/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/krishnasar-fm.webp",
       "website": "krishnasarfm.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "नेपालगञ्ज",
+        "Nepalgunj"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:8429/stream"
+      ]
     },
     {
       "id": "b-fm",
@@ -544,7 +718,11 @@
       "stream": "https://onlineradio.websoftitnepal.com:7011/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/b-fm.webp",
       "website": "bfm912.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "विराटनगर",
+        "Biratnagar"
+      ]
     },
     {
       "id": "radio-prakriti",
@@ -558,21 +736,14 @@
       "stream": "https://live.itech.host:8939/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-prakriti.webp",
       "website": "radioprakriti.com",
-      "codec": "mp3"
-    },
-    {
-      "id": "pradesh-fm",
-      "name": "Pradesh FM",
-      "nepali": "प्रदेश एफएम",
-      "frequency": "105 MHz",
-      "tags": [
-        "news",
-        "regional"
+      "codec": "mp3",
+      "place": [
+        "दाङ",
+        "Dang"
       ],
-      "stream": "http://live.itechnepal.com:8021/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/pradesh-fm.webp",
-      "website": "pradeshfm.com",
-      "codec": "mp3"
+      "alt": [
+        "http://live.itechnepal.com:8934/stream"
+      ]
     },
     {
       "id": "vijaya-fm",
@@ -586,7 +757,11 @@
       "stream": "https://live.itech.host:3320/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/vijaya-fm.webp",
       "website": "vijayafm.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "नवलपुर",
+        "Nawalpur"
+      ]
     },
     {
       "id": "radio-surkhet",
@@ -600,7 +775,11 @@
       "stream": "https://live.itech.host:3830/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-surkhet.webp",
       "website": "radiosurkhet.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "सुर्खेत",
+        "Surkhet"
+      ]
     },
     {
       "id": "butwal-fm",
@@ -614,7 +793,11 @@
       "stream": "http://streaming.softnep.net:8003/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/butwal-fm.webp",
       "website": "butwaldiary.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "बुटवल",
+        "Butwal"
+      ]
     },
     {
       "id": "radio-menchhyayem",
@@ -625,24 +808,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9090/stream",
+      "stream": "https://live.itech.host:9095/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-menchhyayem.webp",
       "website": "mfm.com.np",
-      "codec": "mp3"
-    },
-    {
-      "id": "hamro-radio",
-      "name": "Hamro Radio",
-      "nepali": "हाम्रो रेडियो",
-      "frequency": "103.8 MHz",
-      "tags": [
-        "music",
-        "regional"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9090/stream"
       ],
-      "stream": "http://live.itechnepal.com:9551/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/hamro-radio.webp",
-      "website": "hamroradiofm.org.np",
-      "codec": "mp3"
+      "place": [
+        "तेह्रथुम",
+        "Tehrathum"
+      ]
     },
     {
       "id": "radio-belauri",
@@ -653,10 +829,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9030/stream",
+      "stream": "https://live.itech.host:9035/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-belauri.webp",
       "website": "radiobelauri.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9030/stream"
+      ],
+      "place": [
+        "कञ्चनपुर",
+        "Kanchanpur"
+      ]
     },
     {
       "id": "radio-marsyangdi",
@@ -667,10 +850,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9120/stream",
+      "stream": "https://live.itech.host:9125/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-marsyangdi.webp",
       "website": "radiomarsyangdi.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9120/stream"
+      ],
+      "place": [
+        "लमजुङ",
+        "Lamjung"
+      ]
     },
     {
       "id": "buddha-awaaz",
@@ -684,7 +874,14 @@
       "stream": "https://live.itech.host:9358/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/buddha-awaaz.webp",
       "website": "buddhaawaaz.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "कपिलवस्तु",
+        "Kapilvastu"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:9353/stream"
+      ]
     },
     {
       "id": "choice-fm",
@@ -695,10 +892,17 @@
         "music",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8466/stream",
+      "stream": "https://live.itech.host:8471/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/choice-fm.webp",
       "website": "choicefm.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8466/stream"
+      ],
+      "place": [
+        "गोरखा",
+        "Gorkha"
+      ]
     },
     {
       "id": "radio-makwanpur",
@@ -712,7 +916,11 @@
       "stream": "https://streaming.softnep.net:10984/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-makwanpur.webp",
       "website": "radiomakawanpur.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "हेटौंडा",
+        "Hetauda"
+      ]
     },
     {
       "id": "radio-bheriganga",
@@ -723,10 +931,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8001/stream",
+      "stream": "https://live.itech.host:8006/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-bheriganga.webp",
       "website": "radiobheriganga.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8001/stream"
+      ],
+      "place": [
+        "सुर्खेत",
+        "Surkhet"
+      ]
     },
     {
       "id": "radio-dhorbarahi",
@@ -737,10 +952,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9491/stream",
+      "stream": "https://live.itech.host:9496/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-dhorbarahi.webp",
       "website": "radiodhorbarahi.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9491/stream"
+      ],
+      "place": [
+        "तनहुँ",
+        "Tanahun"
+      ]
     },
     {
       "id": "radio-sanobheri",
@@ -751,10 +973,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9425/stream",
+      "stream": "https://live.itech.host:9425/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-sanobheri.webp",
       "website": "radiosanobheri.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9425/stream"
+      ],
+      "place": [
+        "रुकुम",
+        "Rukum"
+      ]
     },
     {
       "id": "radio-birat",
@@ -765,10 +994,17 @@
         "music",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9168/stream",
+      "stream": "https://live.itech.host:9173/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-birat.webp",
       "website": "radiobirat.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9168/stream"
+      ],
+      "place": [
+        "झापा",
+        "Jhapa"
+      ]
     },
     {
       "id": "khandbari-fm",
@@ -779,10 +1015,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8286/stream",
+      "stream": "https://live.itech.host:8291/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/khandbari-fm.webp",
       "website": "kfm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8286/stream"
+      ],
+      "place": [
+        "सङ्खुवासभा",
+        "Sankhuwasabha"
+      ]
     },
     {
       "id": "radio-vision",
@@ -796,7 +1039,14 @@
       "stream": "https://live.itech.host:3765/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-vision.webp",
       "website": "radiovision.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "झापा",
+        "Jhapa"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:3760/stream"
+      ]
     },
     {
       "id": "nepaliko-radio",
@@ -823,7 +1073,14 @@
       "stream": "https://live.itech.host:4675/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/nagarik-fm.webp",
       "website": "nagarikfm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "झापा",
+        "Jhapa"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:4670/stream"
+      ]
     },
     {
       "id": "radio-harpal",
@@ -851,7 +1108,14 @@
       "stream": "https://live.itech.host:4585/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/tilottama-fm.webp",
       "website": "tilottamafm.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "रुपन्देही",
+        "Rupandehi"
+      ],
+      "alt": [
+        "http://live.itechnepal.com:4580/stream"
+      ]
     },
     {
       "id": "radio-mukti",
@@ -865,7 +1129,11 @@
       "stream": "http://live.itechnepal.com:9156/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-mukti.webp",
       "website": "radiomukti.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "बुटवल",
+        "Butwal"
+      ]
     },
     {
       "id": "radio-sunwal",
@@ -876,10 +1144,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8810/stream",
+      "stream": "https://live.itech.host:8815/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-sunwal.webp",
       "website": "radiosunwal.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8810/stream"
+      ],
+      "place": [
+        "नवलपरासी",
+        "Nawalparasi"
+      ]
     },
     {
       "id": "radio-gurbaba",
@@ -890,10 +1165,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8658/stream",
+      "stream": "https://live.itech.host:8663/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-gurbaba.webp",
       "website": "radiogurbaba.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8658/stream"
+      ],
+      "place": [
+        "बर्दिया",
+        "Bardiya"
+      ]
     },
     {
       "id": "navajyoti-fm",
@@ -918,10 +1200,17 @@
         "music",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8974/stream",
+      "stream": "https://live.itech.host:8979/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-chimteshwor.webp",
       "website": "friendsfm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8974/stream"
+      ],
+      "place": [
+        "नुवाकोट",
+        "Nuwakot"
+      ]
     },
     {
       "id": "dhurbatara-fm",
@@ -932,10 +1221,13 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:8834/stream",
+      "stream": "https://live.itech.host:8839/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/dhurbatara-fm.webp",
       "website": "dtfm.org",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:8834/stream"
+      ]
     },
     {
       "id": "radio-safalta",
@@ -946,10 +1238,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9144/stream",
+      "stream": "https://live.itech.host:9149/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-safalta.webp",
       "website": "radiosafalta.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9144/stream"
+      ],
+      "place": [
+        "पोखरा",
+        "Pokhara"
+      ]
     },
     {
       "id": "saptarangi-fm",
@@ -963,7 +1262,11 @@
       "stream": "https://streaming.softnep.net:10818/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/saptarangi-fm.webp",
       "website": "saptarangifm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "झापा",
+        "Jhapa"
+      ]
     },
     {
       "id": "radio-tharuhat",
@@ -988,10 +1291,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://streaming.softnep.net:8077/;stream.nsv&type=mp3",
+      "stream": "https://streaming.softnep.net:10981/;",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-madhyabindu.webp",
       "website": "madhyabindufm.org.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://streaming.softnep.net:8077/;stream.nsv&type=mp3"
+      ],
+      "place": [
+        "नवलपुर",
+        "Nawalpur"
+      ]
     },
     {
       "id": "unique-fm",
@@ -1005,7 +1315,11 @@
       "stream": "https://onlineradio.websoftitnepal.com/8054/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/unique-fm.webp",
       "website": "uniquefm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "रुकुम",
+        "Rukum"
+      ]
     },
     {
       "id": "radio-taplejung",
@@ -1016,10 +1330,17 @@
         "news",
         "regional"
       ],
-      "stream": "http://live.itechnepal.com:9012/stream",
+      "stream": "https://live.itech.host:9017/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-taplejung.webp",
       "website": "radiotaplejung.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "alt": [
+        "http://live.itechnepal.com:9012/stream"
+      ],
+      "place": [
+        "ताप्लेजुङ",
+        "Taplejung"
+      ]
     },
     {
       "id": "ninglasaini-fm",
@@ -1033,7 +1354,11 @@
       "stream": "https://streaming.softnep.net:10908/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/ninglasaini-fm.webp",
       "website": "ninglashainionline.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "बैतडी",
+        "Baitadi"
+      ]
     },
     {
       "id": "itahari-fm",
@@ -1047,21 +1372,11 @@
       "stream": "https://live.itech.host:2880/stream",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/itahari-fm.webp",
       "website": "itaharifm.com.np",
-      "codec": "mp3"
-    },
-    {
-      "id": "radio-chautari",
-      "name": "Radio Chautari",
-      "nepali": "रेडियो चौतारी",
-      "frequency": "91.4 MHz",
-      "tags": [
-        "music",
-        "regional"
-      ],
-      "stream": "http://live.itechnepal.com:9383/stream",
-      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/radio-chautari.webp",
-      "website": "chautarilive.com",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "इटहरी",
+        "Itahari"
+      ]
     },
     {
       "id": "tinau-fm",
@@ -1075,7 +1390,506 @@
       "stream": "https://streaming.softnep.net:10854/;stream.nsv&type=mp3",
       "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@c4f51bbe/images/radios/tinau-fm.webp",
       "website": "tinaufm.com.np",
-      "codec": "mp3"
+      "codec": "mp3",
+      "place": [
+        "बुटवल",
+        "Butwal"
+      ]
+    },
+    {
+      "id": "grace-fm",
+      "name": "Grace FM",
+      "nepali": "ग्रेस एफएम",
+      "frequency": "107.6 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9418/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/grace-fm.webp",
+      "website": "gracefm.com.np",
+      "alt": [
+        "http://live.itechnepal.com:9413/stream"
+      ],
+      "place": [
+        "भक्तपुर",
+        "Bhaktapur"
+      ]
+    },
+    {
+      "id": "radio-makalu",
+      "name": "Radio Makalu",
+      "nepali": "रेडियो मकालु",
+      "frequency": "102.1 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://onlineradio.websoftitnepal.com/8032/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-makalu.webp",
+      "website": "radiomakalu.com.np",
+      "place": [
+        "विराटनगर",
+        "Biratnagar"
+      ]
+    },
+    {
+      "id": "red-fm",
+      "name": "Red FM",
+      "nepali": "रेड एफएम",
+      "frequency": "101 MHz",
+      "tags": [
+        "music",
+        "regional"
+      ],
+      "stream": "https://onlineradio.websoftitnepal.com/8074/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/red-fm.webp",
+      "website": "redfm.com.np",
+      "place": [
+        "विराटनगर",
+        "Biratnagar"
+      ]
+    },
+    {
+      "id": "prime-fm",
+      "name": "Prime FM",
+      "nepali": "प्राइम एफएम",
+      "frequency": "105.2 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:3070/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/prime-fm.webp",
+      "website": "primefm.org.np",
+      "place": [
+        "मोरङ",
+        "Morang"
+      ]
+    },
+    {
+      "id": "radio-betana",
+      "name": "Radio Betana",
+      "nepali": "रेडियो वेतना",
+      "frequency": "97.1 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://centova1.toofancom.com/proxy/radiobetana?mp=/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-betana.webp",
+      "website": "radiobetana.com.np",
+      "place": [
+        "मोरङ",
+        "Morang"
+      ]
+    },
+    {
+      "id": "popular-fm",
+      "name": "Popular FM",
+      "nepali": "पपुलर एफएम",
+      "frequency": "99.5 MHz",
+      "tags": [
+        "music",
+        "regional"
+      ],
+      "stream": "https://onlineradio.websoftitnepal.com/8024/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/popular-fm.webp",
+      "website": "popularfm.com.np",
+      "place": [
+        "सुनसरी",
+        "Sunsari"
+      ]
+    },
+    {
+      "id": "radio-pariwartan",
+      "name": "Radio Pariwartan",
+      "nepali": "रेडियो परिवर्तन",
+      "frequency": "89.4 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://antares.dribbcast.com/proxy/radiopariwartan/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-pariwartan.webp",
+      "website": "radiopariwartan.org.np",
+      "place": [
+        "सुनसरी",
+        "Sunsari"
+      ]
+    },
+    {
+      "id": "ganatantra-fm",
+      "name": "Ganatantra FM",
+      "nepali": "गणतन्त्र एफएम",
+      "frequency": "95.1 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9167/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/ganatantra-fm.webp",
+      "website": "ganatantrafm.com.np",
+      "alt": [
+        "http://live.itechnepal.com:9162/stream"
+      ],
+      "place": [
+        "धरान",
+        "Dharan"
+      ]
+    },
+    {
+      "id": "pathibhara-fm",
+      "name": "Pathibhara FM",
+      "nepali": "पाथीभरा एफएम",
+      "frequency": "93.6 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:8749/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/pathibhara-fm.webp",
+      "website": "pathibharafm.org.np",
+      "place": [
+        "झापा",
+        "Jhapa"
+      ]
+    },
+    {
+      "id": "radio-tamor",
+      "name": "Radio Tamor",
+      "nepali": "रेडियो तमोर",
+      "frequency": "102 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:8945/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-tamor.webp",
+      "website": "radiotamor.com",
+      "alt": [
+        "http://live.itechnepal.com:8940/stream"
+      ],
+      "place": [
+        "ताप्लेजुङ",
+        "Taplejung"
+      ]
+    },
+    {
+      "id": "gunjan-fm",
+      "name": "Gunjan FM",
+      "nepali": "गुञ्जन एफएम",
+      "frequency": "105.3 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9442/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/gunjan-fm.webp",
+      "website": "gunjanfm.com",
+      "alt": [
+        "http://live.itechnepal.com:9437/stream"
+      ],
+      "place": [
+        "रौतहट",
+        "Rautahat"
+      ]
+    },
+    {
+      "id": "radio-bhimeshwor",
+      "name": "Radio Bhimeshwor",
+      "nepali": "रेडियो भीमेश्वर",
+      "frequency": "90.8 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:4495/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-bhimeshwor.webp",
+      "website": "radiobhimeshwor.com.np",
+      "alt": [
+        "http://live.itechnepal.com:4490/stream"
+      ],
+      "place": [
+        "दोलखा",
+        "Dolakha"
+      ]
+    },
+    {
+      "id": "helambu-fm",
+      "name": "Helambu FM",
+      "nepali": "हेलम्बु एफएम",
+      "frequency": "89.6 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:8015/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/helambu-fm.webp",
+      "website": "helambufm.com.np",
+      "place": [
+        "सिन्धुपाल्चोक",
+        "Sindhupalchok"
+      ]
+    },
+    {
+      "id": "radio-jugal",
+      "name": "Radio Jugal",
+      "nepali": "रेडियो जुगल",
+      "frequency": "98.1 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:2170/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-jugal.webp",
+      "website": "radiojugal.com.np",
+      "place": [
+        "सिन्धुपाल्चोक",
+        "Sindhupalchok"
+      ]
+    },
+    {
+      "id": "radio-sindhuligadhi",
+      "name": "Radio Sindhuligadhi",
+      "nepali": "रेडियो सिन्धुलीगढी",
+      "frequency": "92 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:1525/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-sindhuligadhi.webp",
+      "website": "radiosindhuligadhi.com.np",
+      "alt": [
+        "http://live.itechnepal.com:1520/stream"
+      ],
+      "place": [
+        "सिन्धुली",
+        "Sindhuli"
+      ]
+    },
+    {
+      "id": "radio-dhading",
+      "name": "Radio Dhading",
+      "nepali": "रेडियो धादिङ",
+      "frequency": "106 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9454/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-dhading.webp",
+      "website": "radiodhading.org",
+      "place": [
+        "धादिङ",
+        "Dhading"
+      ]
+    },
+    {
+      "id": "radio-bihani",
+      "name": "Radio Bihani",
+      "nepali": "रेडियो बिहानी",
+      "frequency": "97.6 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9113/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-bihani.webp",
+      "website": "radiobihani.org",
+      "place": [
+        "धादिङ",
+        "Dhading"
+      ]
+    },
+    {
+      "id": "radio-nikash",
+      "name": "Radio Nikash",
+      "nepali": "रेडियो निकास",
+      "frequency": "93.4 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://onlineradio.websoftitnepal.com/8094/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-nikash.webp",
+      "website": "radionikash.com",
+      "place": [
+        "हेटौंडा",
+        "Hetauda"
+      ]
+    },
+    {
+      "id": "synergy-fm",
+      "name": "Synergy FM",
+      "nepali": "सिनर्जी एफएम",
+      "frequency": "91.6 MHz",
+      "tags": [
+        "music",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:3880/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/synergy-fm.webp",
+      "website": "synergyfm.com.np",
+      "place": [
+        "चितवन",
+        "Chitwan"
+      ]
+    },
+    {
+      "id": "darpan-fm",
+      "name": "Darpan FM",
+      "nepali": "दर्पण एफएम",
+      "frequency": "99.2 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:1730/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/darpan-fm.webp",
+      "website": "darpanfm.com.np",
+      "place": [
+        "नवलपुर",
+        "Nawalpur"
+      ]
+    },
+    {
+      "id": "radio-galkot",
+      "name": "Radio Galkot",
+      "nepali": "रेडियो गलकोट",
+      "frequency": "102.4 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:1270/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-galkot.webp",
+      "website": "galkotfm.com.np",
+      "place": [
+        "बागलुङ",
+        "Baglung"
+      ]
+    },
+    {
+      "id": "radio-sarathi",
+      "name": "Radio Sarathi",
+      "nepali": "रेडियो सारथी",
+      "frequency": "107.4 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9472/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-sarathi.webp",
+      "website": "radiosarathi.com.np",
+      "alt": [
+        "http://live.itechnepal.com:9467/stream"
+      ],
+      "place": [
+        "बागलुङ",
+        "Baglung"
+      ]
+    },
+    {
+      "id": "radio-lumbini",
+      "name": "Radio Lumbini",
+      "nepali": "रेडियो लुम्बिनी",
+      "frequency": "96.8 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:4515/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-lumbini.webp",
+      "website": "radiolumbini.org",
+      "alt": [
+        "http://live.itechnepal.com:4510/stream"
+      ],
+      "place": [
+        "रुपन्देही",
+        "Rupandehi"
+      ]
+    },
+    {
+      "id": "radio-muktinath",
+      "name": "Radio Muktinath",
+      "nepali": "रेडियो मुक्तिनाथ",
+      "frequency": "90.8 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9185/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-muktinath.webp",
+      "website": "radiomuktinath.org.np",
+      "alt": [
+        "http://live.itechnepal.com:9180/stream"
+      ],
+      "place": [
+        "पाल्पा",
+        "Palpa"
+      ]
+    },
+    {
+      "id": "radio-rapti",
+      "name": "Radio Rapti",
+      "nepali": "रेडियो राप्ती",
+      "frequency": "104.8 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:3250/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-rapti.webp",
+      "website": "radiorapti.org.np",
+      "alt": [
+        "http://live.itechnepal.com:9036/stream"
+      ],
+      "place": [
+        "सल्यान",
+        "Salyan"
+      ]
+    },
+    {
+      "id": "tikapur-fm",
+      "name": "Radio Tikapur",
+      "nepali": "रेडियो टीकापुर",
+      "frequency": "101 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "http://live.itechnepal.com:9514/live",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/tikapur-fm.webp",
+      "website": "tikapurfm.org",
+      "alt": [
+        "https://live.itech.host:9519/live"
+      ],
+      "place": [
+        "कैलाली",
+        "Kailali"
+      ]
+    },
+    {
+      "id": "radio-paurakhi",
+      "name": "Radio Paurakhi",
+      "nepali": "रेडियो पौरखी",
+      "frequency": "90.4 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:8903/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@55bc700a/images/radios/radio-paurakhi.webp",
+      "website": "radiopaurakhi.org.np",
+      "alt": [
+        "http://live.itechnepal.com:8898/stream"
+      ],
+      "place": [
+        "बाजुरा",
+        "Bajura"
+      ]
     }
   ]
 }

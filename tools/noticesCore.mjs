@@ -32,6 +32,7 @@ export const NOTICE_SCREENS = [
   'calendar', 'rashifal', 'news', 'more',
   'converter', 'weather', 'goldSilver', 'unit', 'fuel', 'vegetables', 'forex',
   'muhurat', 'upcoming', 'radio', 'reminders', 'settings',
+  'riddles', // since 1.7.3; older versions ignore it
 ];
 
 export const WEB_ORIGIN = 'https://sahajpatro.web.app';
