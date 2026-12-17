@@ -1,7 +1,7 @@
 {
   "source": "sharesansar:sectorwise+today-share-price",
-  "updated_at": "2026-12-17T07:58:14Z",
-  "count": 491,
+  "updated_at": "2026-12-17T12:24:41Z",
+  "count": 492,
   "data": {
     "ACLBSL": "Microfinance",
     "ACLBSLP": "Promoter Shares",
@@ -405,6 +405,7 @@
     "SGHL": "Hydropower",
     "SGI": "Non-Life Insurance",
     "SGIC": "Non-Life Insurance",
+    "SGICP": "Promoter Shares",
     "SGM": "Hydropower",
     "SHANTA": "Manufacturing and Processing",
     "SHEL": "Hydropower",
