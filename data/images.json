@@ -1,10 +1,16 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-17",
   "images": {
+    "achala-saptami": "images/achala-saptami-b969227d.webp",
+    "adhikmas-samapti": "images/adhikmas-samapti-247053f4.webp",
     "basanta-panchami-vrata": "images/basanta-panchami-vrata-d3899167.webp",
+    "bhishma-dwadashi": "images/bhishma-dwadashi-9efffd1b.webp",
+    "chaite-dashain": "images/chaite-dashain-e1b6a8ec.webp",
     "dattatreya-jayanti": "images/dattatreya-jayanti-0db10f45.webp",
     "dhanya-purnima": "images/dhanya-purnima-e3664ea4.webp",
+    "dron-navami": "images/dron-navami-e415a996.webp",
+    "eid-ul-fitr": "images/eid-ul-fitr-0fe05f97.webp",
     "gangaur-puja-aarambha": "images/gangaur-puja-aarambha-bba6bf7a.webp",
     "ghiu-chaku-khane-din": "images/ghiu-chaku-khane-din-b9022cdf.webp",
     "guru-gobind-singh-jayanti": "images/guru-gobind-singh-jayanti-7bfea7e9.webp",
