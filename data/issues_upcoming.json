@@ -486,6 +486,16 @@
     ],
     "rightshare": [
       {
+        "symbol": "NICA",
+        "company": "NIC Asia Bank Limited",
+        "units": "74587835",
+        "price": "100",
+        "openingDate": "2027-01-01",
+        "closingDate": "2027-01-21",
+        "status": "Coming Soon",
+        "manager": "NIMB Ace Capital Limited"
+      },
+      {
         "symbol": "HPPL",
         "company": "Himalayan Power Partner Limited",
         "units": "5327085",
@@ -724,16 +734,6 @@
         "closingDate": "2024-12-31",
         "status": "Closed",
         "manager": "LS Capital Limited"
-      },
-      {
-        "symbol": "AKJCL",
-        "company": "Ankhukhola Hydropower Company Limited",
-        "units": "12000000",
-        "price": "100",
-        "openingDate": "2024-08-11",
-        "closingDate": "2024-09-01",
-        "status": "Closed",
-        "manager": "Nabil Investment Banking Limited"
       }
     ],
     "mutualfund": [
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-17T01:09:07Z"
+  "updated_at": "2026-12-17T07:50:19Z"
 }

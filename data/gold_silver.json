@@ -3,11 +3,11 @@
   "rates": {
     "fine_gold_per_tola": 249900,
     "fine_gold_per_10g": 214253,
-    "silver_per_tola": 3125,
-    "silver_per_10g": 2679,
+    "silver_per_tola": 3150,
+    "silver_per_10g": 2701,
     "tejabi_gold_per_tola": 249200,
     "tejabi_gold_per_10g": 213652
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-17T01:09:00Z"
+  "updated_at": "2026-12-17T07:50:10Z"
 }
