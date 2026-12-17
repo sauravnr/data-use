@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "updatedAt": "2026-12-17",
   "items": [
     {
@@ -13,27 +13,7 @@
       },
       "action": "screen:riddles",
       "minAppVersion": "1.7.2"
-    },
-    {
-      "id": "riddles-173",
-      "kind": "banner",
-      "start": "2083-09-02",
-      "end": "2083-09-09",
-      "title": {
-        "ne": "नयाँ: गाउँ खाने कथा र क्विज",
-        "en": "New: riddles and a quiz"
-      },
-      "body": {
-        "ne": "हरेक दिन पाँच नयाँ प्रश्न। आज कति मिलाउनुहुन्छ?",
-        "en": "Five new questions every day. How many can you get right?"
-      },
-      "button": {
-        "ne": "खेल्नुहोस्",
-        "en": "Play now"
-      },
-      "action": "screen:riddles",
-      "minAppVersion": "1.7.2"
     }
   ],
-  "signature": "JvmCECcoOBzj0TkikRENFNO1czwxIiNDQDsc14gmozH4o3kXFgpcf77HlbcYrvQRiobuAhMRF/wOlaheqsJUCA=="
+  "signature": "bolNrRWmEunF+xRxGhq9a++vgCgNG8dW43DkWQK3cSyiFfvQbbSRbZ7KOcL3Zqu6ynH/r6B5Oomr/fZeOcHWAA=="
 }
