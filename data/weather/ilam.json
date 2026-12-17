@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-17T14:42:18Z",
-  "forecast_made_at": "2026-12-17T13:16:39Z",
+  "updated_at": "2026-12-17T16:08:23Z",
+  "forecast_made_at": "2026-12-17T13:16:37Z",
   "city_id": "ilam",
   "elevation_m": 1026,
   "hourly": {
@@ -1055,7 +1055,7 @@
       17.1
     ],
     "temperature_2m_min": [
-      5.1,
+      6.6,
       3.8,
       6.2,
       7.5,

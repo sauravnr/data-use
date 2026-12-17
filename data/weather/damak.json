@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-17T14:42:18Z",
-  "forecast_made_at": "2026-12-17T13:16:38Z",
+  "updated_at": "2026-12-17T16:08:23Z",
+  "forecast_made_at": "2026-12-17T13:16:39Z",
   "city_id": "damak",
   "elevation_m": 127,
   "hourly": {
@@ -1055,7 +1055,7 @@
       23.3
     ],
     "temperature_2m_min": [
-      11.3,
+      12.1,
       10.7,
       10.7,
       12.2,

@@ -1,6 +1,6 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-17T14:42:18Z",
+  "updated_at": "2026-12-17T16:08:23Z",
   "forecast_made_at": "2026-12-17T13:16:37Z",
   "city_id": "charikot",
   "elevation_m": 1884,
@@ -1055,7 +1055,7 @@
       18.9
     ],
     "temperature_2m_min": [
-      -2.2,
+      -2.1,
       -2.5,
       -2.5,
       -0.3,

@@ -1,6 +1,6 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-17T14:42:18Z",
+  "updated_at": "2026-12-17T16:08:23Z",
   "forecast_made_at": "2026-12-17T13:16:39Z",
   "city_id": "jomsom",
   "elevation_m": 2909,
@@ -1055,7 +1055,7 @@
       11.4
     ],
     "temperature_2m_min": [
-      -11.2,
+      -10.4,
       -11.2,
       -2.2,
       1.1,
