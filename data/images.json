@@ -1,10 +1,18 @@
 {
-  "version": 3,
+  "version": 5,
   "updatedAt": "2026-12-17",
   "images": {
     "basanta-panchami-vrata": "images/basanta-panchami-vrata-d3899167.webp",
+    "dattatreya-jayanti": "images/dattatreya-jayanti-0db10f45.webp",
     "dhanya-purnima": "images/dhanya-purnima-e3664ea4.webp",
+    "gangaur-puja-aarambha": "images/gangaur-puja-aarambha-bba6bf7a.webp",
     "ghiu-chaku-khane-din": "images/ghiu-chaku-khane-din-b9022cdf.webp",
-    "national-unity-day": "images/national-unity-day-e6c049e4.webp"
+    "guru-gobind-singh-jayanti": "images/guru-gobind-singh-jayanti-7bfea7e9.webp",
+    "kavi-siromani-lekhnath-jayanti": "images/kavi-siromani-lekhnath-jayanti-d027b11a.webp",
+    "matsya-jayanti-vrata": "images/matsya-jayanti-vrata-01ae9dd0.webp",
+    "national-unity-day": "images/national-unity-day-e6c049e4.webp",
+    "ramadan": "images/ramadan-68ee2c51.webp",
+    "seto-machhindranath-rath-yatra": "images/seto-machhindranath-rath-yatra-5cb123e0.webp",
+    "uttarayan-arambha": "images/uttarayan-arambha-bd1dca0f.webp"
   }
 }
