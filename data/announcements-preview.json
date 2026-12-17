@@ -1,7 +1,19 @@
 {
-  "version": 16,
+  "version": 17,
   "updatedAt": "2026-12-17",
   "items": [
+    {
+      "id": "riddles-173-line",
+      "kind": "line",
+      "start": "2083-09-02",
+      "end": "2083-09-09",
+      "title": {
+        "ne": "नयाँ: गाउँ खाने कथा र क्विज, हरेक दिन",
+        "en": "New: riddles and a quiz, every day"
+      },
+      "action": "screen:riddles",
+      "minAppVersion": "1.7.2"
+    },
     {
       "id": "riddles-173",
       "kind": "banner",
@@ -23,5 +35,5 @@
       "minAppVersion": "1.7.2"
     }
   ],
-  "signature": "0TyugYc11A7cgZl2W3h/pwIE7Esgsgkjeh0A5aiCNYUhm7Rlyi3pA3OWeJJWhdJ/BhSFKt0krFRxExWZsdOSDg=="
+  "signature": "JvmCECcoOBzj0TkikRENFNO1czwxIiNDQDsc14gmozH4o3kXFgpcf77HlbcYrvQRiobuAhMRF/wOlaheqsJUCA=="
 }
