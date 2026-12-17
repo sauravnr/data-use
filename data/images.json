@@ -1,5 +1,10 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-18",
-  "images": {}
+  "version": 3,
+  "updatedAt": "2026-12-17",
+  "images": {
+    "basanta-panchami-vrata": "images/basanta-panchami-vrata-d3899167.webp",
+    "dhanya-purnima": "images/dhanya-purnima-e3664ea4.webp",
+    "ghiu-chaku-khane-din": "images/ghiu-chaku-khane-din-b9022cdf.webp",
+    "national-unity-day": "images/national-unity-day-e6c049e4.webp"
+  }
 }
