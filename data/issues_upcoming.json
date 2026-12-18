@@ -2,6 +2,16 @@
   "categories": {
     "ipo": [
       {
+        "symbol": "KPL",
+        "company": "Kantipur Pharmaceuticals Lab Limited",
+        "units": "729000",
+        "price": "100",
+        "openingDate": "2027-01-01",
+        "closingDate": "2027-01-06",
+        "status": "Coming Soon",
+        "manager": "Muktinath Capital Limited"
+      },
+      {
         "symbol": "HPHL",
         "company": "Him Parbat Hydropower Limited",
         "units": "3464500",
@@ -240,16 +250,6 @@
         "closingDate": "2025-11-09",
         "status": "Closed",
         "manager": "Prabhu Capital Limited"
-      },
-      {
-        "symbol": "SAIL",
-        "company": "Shreenagar Agritech Industries Limited",
-        "units": "2510493",
-        "price": "100",
-        "openingDate": "2025-10-12",
-        "closingDate": "2025-10-15",
-        "status": "Closed",
-        "manager": "Nabil Investment Banking Limited"
       }
     ],
     "fpo": [
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-18T01:02:59Z"
+  "updated_at": "2026-12-18T07:24:45Z"
 }
