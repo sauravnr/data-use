@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-18T15:58:48Z",
-  "forecast_made_at": "2026-12-18T13:17:10Z",
+  "updated_at": "2026-12-18T17:54:18Z",
+  "forecast_made_at": "2026-12-18T17:17:54Z",
   "city_id": "taplejung",
   "elevation_m": 1594,
   "hourly": {
@@ -1055,7 +1055,7 @@
       19.0
     ],
     "temperature_2m_min": [
-      5.4,
+      5.6,
       5.3,
       4.8,
       6.7,
