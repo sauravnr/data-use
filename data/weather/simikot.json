@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-19T15:14:23Z",
-  "forecast_made_at": "2026-12-19T13:15:47Z",
+  "updated_at": "2026-12-19T17:20:54Z",
+  "forecast_made_at": "2026-12-19T17:15:55Z",
   "city_id": "simikot",
   "elevation_m": 2707,
   "hourly": {
@@ -1056,7 +1056,7 @@
     ],
     "temperature_2m_min": [
       -9.5,
-      -7.1,
+      -7.0,
       -8.8,
       -9.3,
       -9.4,
