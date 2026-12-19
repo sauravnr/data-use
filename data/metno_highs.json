@@ -649,7 +649,7 @@
       "city:pokhara": 15.1,
       "city:gorkha": 12.1,
       "city:bandipur": 14.9,
-      "city:baglung": 17.4,
+      "city:baglung": 17.3,
       "city:syangja": 12.3,
       "city:tansen": 14.8,
       "city:beni": 18.1,
@@ -694,7 +694,7 @@
       "station:Chandragadi Airport": 21.8,
       "station:Dadeldhura": 15.8,
       "station:Dhangadi": 18.2,
-      "station:Dhankuta": 15.2,
+      "station:Dhankuta": 15.3,
       "station:Dharan": 18.7,
       "station:Dipayal": 22.2,
       "station:Ghorahi": 16.0,
@@ -720,7 +720,7 @@
       "city:pokhara": 16.1,
       "city:gorkha": 13.6,
       "city:bandipur": 16.3,
-      "city:baglung": 19.2,
+      "city:baglung": 18.9,
       "city:syangja": 13.9,
       "city:tansen": 16.1,
       "city:beni": 20.7,
@@ -765,8 +765,8 @@
       "station:Chandragadi Airport": 22.8,
       "station:Dadeldhura": 19.2,
       "station:Dhangadi": 19.0,
-      "station:Dhankuta": 17.4,
-      "station:Dharan": 20.3,
+      "station:Dhankuta": 17.0,
+      "station:Dharan": 20.1,
       "station:Dipayal": 25.5,
       "station:Ghorahi": 16.7,
       "station:Janakpur": 21.0,
@@ -782,5 +782,5 @@
       "station:Taplejung": 15.5
     }
   },
-  "updated_at": "2026-12-19T00:56:39Z"
+  "updated_at": "2026-12-19T01:16:44Z"
 }
