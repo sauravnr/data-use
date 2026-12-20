@@ -1,6 +1,6 @@
 {
   "source": "DHM Nepal",
-  "updated_at": "2026-12-20T07:13:37Z",
+  "updated_at": "2026-12-20T07:29:40Z",
   "issue_date": "2026-12-20T03:00:00.000Z",
   "observations": [
     {
@@ -194,37 +194,6 @@
     }
   ],
   "city_readings": {
-    "kathmandu": {
-      "city_id": "kathmandu",
-      "sunrise": "6:43:11 AM",
-      "sunset": "5:19:08 PM",
-      "station_id": "376",
-      "station_name": "Panipokhari",
-      "station_lat": 27.72863611,
-      "station_lon": 85.32415,
-      "station_distance_km": 1.27,
-      "station_direction": "North",
-      "current_temp": 12.8,
-      "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 1318,
-      "station_elev_m": 1335,
-      "temp_at_city": 12.9
-    },
-    "gorkha": {
-      "city_id": "gorkha",
-      "sunrise": "6:46:40 AM",
-      "sunset": "5:21:10 PM",
-      "station_id": "1956",
-      "station_name": "Gorkha Agromet",
-      "station_lat": 27.971,
-      "station_lon": 84.5916,
-      "station_distance_km": 5.21,
-      "station_direction": "South West",
-      "current_temp": 15.6,
-      "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 1394,
-      "station_elev_m": 723
-    },
     "banepa": {
       "city_id": "banepa",
       "sunrise": "6:41:48 AM",
@@ -240,22 +209,6 @@
       "city_elev_m": 1466,
       "station_elev_m": 1553,
       "temp_at_city": 11.9
-    },
-    "bhaktapur": {
-      "city_id": "bhaktapur",
-      "sunrise": "6:42:37 AM",
-      "sunset": "5:18:51 PM",
-      "station_id": "395",
-      "station_name": "Changu Narayan",
-      "station_lat": 27.71605833,
-      "station_lon": 85.42675556,
-      "station_distance_km": 5.0,
-      "station_direction": "North",
-      "current_temp": 12.3559999466,
-      "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 1340,
-      "station_elev_m": 1517,
-      "temp_at_city": 13.5
     },
     "lalitpur": {
       "city_id": "lalitpur",
@@ -273,21 +226,52 @@
       "station_elev_m": 1344,
       "temp_at_city": 11.2
     },
-    "kirtipur": {
-      "city_id": "kirtipur",
-      "sunrise": "6:43:15 AM",
-      "sunset": "5:19:26 PM",
-      "station_id": "280",
-      "station_name": "Kirtipur",
-      "station_lat": 27.681669,
-      "station_lon": 85.289743,
-      "station_distance_km": 1.24,
-      "station_direction": "East",
-      "current_temp": 11.15,
+    "gorkha": {
+      "city_id": "gorkha",
+      "sunrise": "6:46:40 AM",
+      "sunset": "5:21:10 PM",
+      "station_id": "1956",
+      "station_name": "Gorkha Agromet",
+      "station_lat": 27.971,
+      "station_lon": 84.5916,
+      "station_distance_km": 5.21,
+      "station_direction": "South West",
+      "current_temp": 15.6,
       "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 1378,
-      "station_elev_m": 1317,
-      "temp_at_city": 10.8
+      "city_elev_m": 1394,
+      "station_elev_m": 723
+    },
+    "pokhara": {
+      "city_id": "pokhara",
+      "sunrise": "6:50:48 AM",
+      "sunset": "5:22:13 PM",
+      "station_id": "758",
+      "station_name": "Pokhara Airport",
+      "station_lat": 28.20018333,
+      "station_lon": 83.97952222,
+      "station_distance_km": 1.2,
+      "station_direction": "South West",
+      "current_temp": 16.2261009216,
+      "observed_at": "2026-11-14T18:30:00+00:00",
+      "city_elev_m": 850,
+      "station_elev_m": 823,
+      "temp_at_city": 16.1
+    },
+    "bhaktapur": {
+      "city_id": "bhaktapur",
+      "sunrise": "6:42:37 AM",
+      "sunset": "5:18:51 PM",
+      "station_id": "395",
+      "station_name": "Changu Narayan",
+      "station_lat": 27.71605833,
+      "station_lon": 85.42675556,
+      "station_distance_km": 5.0,
+      "station_direction": "North",
+      "current_temp": 12.3559999466,
+      "observed_at": "2026-11-14T18:30:00+00:00",
+      "city_elev_m": 1340,
+      "station_elev_m": 1517,
+      "temp_at_city": 13.5
     },
     "dhulikhel": {
       "city_id": "dhulikhel",
@@ -305,21 +289,37 @@
       "station_elev_m": 1553,
       "temp_at_city": 11.8
     },
-    "pokhara": {
-      "city_id": "pokhara",
-      "sunrise": "6:50:48 AM",
-      "sunset": "5:22:13 PM",
-      "station_id": "758",
-      "station_name": "Pokhara Airport",
-      "station_lat": 28.20018333,
-      "station_lon": 83.97952222,
-      "station_distance_km": 1.2,
-      "station_direction": "South West",
-      "current_temp": 16.2261009216,
+    "kathmandu": {
+      "city_id": "kathmandu",
+      "sunrise": "6:43:11 AM",
+      "sunset": "5:19:08 PM",
+      "station_id": "376",
+      "station_name": "Panipokhari",
+      "station_lat": 27.72863611,
+      "station_lon": 85.32415,
+      "station_distance_km": 1.27,
+      "station_direction": "North",
+      "current_temp": 12.8,
       "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 850,
-      "station_elev_m": 823,
-      "temp_at_city": 16.1
+      "city_elev_m": 1318,
+      "station_elev_m": 1335,
+      "temp_at_city": 12.9
+    },
+    "kirtipur": {
+      "city_id": "kirtipur",
+      "sunrise": "6:43:15 AM",
+      "sunset": "5:19:26 PM",
+      "station_id": "280",
+      "station_name": "Kirtipur",
+      "station_lat": 27.681669,
+      "station_lon": 85.289743,
+      "station_distance_km": 1.24,
+      "station_direction": "East",
+      "current_temp": 11.15,
+      "observed_at": "2026-11-14T18:20:00+00:00",
+      "city_elev_m": 1378,
+      "station_elev_m": 1317,
+      "temp_at_city": 10.8
     },
     "bandipur": {
       "city_id": "bandipur",
@@ -353,33 +353,21 @@
       "station_elev_m": 967,
       "temp_at_city": 16.2
     },
-    "syangja": {
-      "city_id": "syangja",
-      "sunrise": "6:50:09 AM",
-      "sunset": "5:23:49 PM",
-      "station_id": "889",
-      "station_name": "Syangja",
-      "station_lat": 28.098775,
-      "station_lon": 83.872177,
-      "station_distance_km": 1.8,
-      "station_direction": "North",
-      "current_temp": 15.7,
-      "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 1243,
-      "station_elev_m": 871
-    },
-    "nepalgunj": {
-      "city_id": "nepalgunj",
-      "sunrise": "7:02:55 AM",
-      "sunset": "5:29:04 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
+    "beni": {
+      "city_id": "beni",
+      "sunrise": "6:52:21 AM",
+      "sunset": "5:24:02 PM",
+      "station_id": "686",
+      "station_name": "Beni Bazar",
+      "station_lat": 28.34222222,
+      "station_lon": 83.56277778,
+      "station_distance_km": 0.94,
+      "station_direction": "South West",
+      "current_temp": 16.6060028076,
+      "observed_at": "2026-11-14T18:30:00+00:00",
+      "city_elev_m": 854,
+      "station_elev_m": 835,
+      "temp_at_city": 16.5
     },
     "tansen": {
       "city_id": "tansen",
@@ -396,34 +384,20 @@
       "city_elev_m": 1262,
       "station_elev_m": 510
     },
-    "butwal": {
-      "city_id": "butwal",
-      "sunrise": "6:54:02 AM",
-      "sunset": "5:23:17 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "beni": {
-      "city_id": "beni",
-      "sunrise": "6:52:21 AM",
-      "sunset": "5:24:02 PM",
-      "station_id": "686",
-      "station_name": "Beni Bazar",
-      "station_lat": 28.34222222,
-      "station_lon": 83.56277778,
-      "station_distance_km": 0.94,
-      "station_direction": "South West",
-      "current_temp": 16.6060028076,
-      "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 854,
-      "station_elev_m": 835,
-      "temp_at_city": 16.5
+    "syangja": {
+      "city_id": "syangja",
+      "sunrise": "6:50:09 AM",
+      "sunset": "5:23:49 PM",
+      "station_id": "889",
+      "station_name": "Syangja",
+      "station_lat": 28.098775,
+      "station_lon": 83.872177,
+      "station_distance_km": 1.8,
+      "station_direction": "North",
+      "current_temp": 15.7,
+      "observed_at": "2026-11-14T18:20:00+00:00",
+      "city_elev_m": 1243,
+      "station_elev_m": 871
     },
     "lumbini": {
       "city_id": "lumbini",
@@ -441,6 +415,19 @@
       "station_elev_m": 98,
       "temp_at_city": 18.4
     },
+    "butwal": {
+      "city_id": "butwal",
+      "sunrise": "6:54:02 AM",
+      "sunset": "5:23:17 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "bhairahawa": {
       "city_id": "bhairahawa",
       "sunrise": "6:54:44 AM",
@@ -456,6 +443,32 @@
       "city_elev_m": 107,
       "station_elev_m": 111,
       "temp_at_city": 19.6
+    },
+    "nepalgunj": {
+      "city_id": "nepalgunj",
+      "sunrise": "7:02:55 AM",
+      "sunset": "5:29:04 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "birendranagar": {
+      "city_id": "birendranagar",
+      "sunrise": "7:01:29 AM",
+      "sunset": "5:30:22 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
     },
     "kapilvastu": {
       "city_id": "kapilvastu",
@@ -473,18 +486,21 @@
       "station_elev_m": 106,
       "temp_at_city": 19.7
     },
-    "birendranagar": {
-      "city_id": "birendranagar",
-      "sunrise": "7:01:29 AM",
-      "sunset": "5:30:22 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
+    "mahendranagar": {
+      "city_id": "mahendranagar",
+      "sunrise": "7:10:15 AM",
+      "sunset": "5:33:12 PM",
+      "station_id": "912",
+      "station_name": "Sundarpur",
+      "station_lat": 28.938294,
+      "station_lon": 80.223685,
+      "station_distance_km": 4.96,
+      "station_direction": "South East",
+      "current_temp": 19.0,
+      "observed_at": "2026-11-14T18:20:00+00:00",
+      "city_elev_m": 217,
+      "station_elev_m": 206,
+      "temp_at_city": 18.9
     },
     "dhangadhi": {
       "city_id": "dhangadhi",
@@ -502,22 +518,6 @@
       "station_elev_m": 190,
       "temp_at_city": 18.6
     },
-    "mahendranagar": {
-      "city_id": "mahendranagar",
-      "sunrise": "7:10:15 AM",
-      "sunset": "5:33:12 PM",
-      "station_id": "912",
-      "station_name": "Sundarpur",
-      "station_lat": 28.938294,
-      "station_lon": 80.223685,
-      "station_distance_km": 4.96,
-      "station_direction": "South East",
-      "current_temp": 19.0,
-      "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 217,
-      "station_elev_m": 206,
-      "temp_at_city": 18.9
-    },
     "tikapur": {
       "city_id": "tikapur",
       "sunrise": "7:05:54 AM",
@@ -533,6 +533,22 @@
       "city_elev_m": 158,
       "station_elev_m": 152,
       "temp_at_city": 17.2
+    },
+    "jumla": {
+      "city_id": "jumla",
+      "sunrise": "6:56:51 AM",
+      "sunset": "5:30:36 PM",
+      "station_id": "598",
+      "station_name": "Jumla Airport",
+      "station_lat": 29.27396667,
+      "station_lon": 82.19415,
+      "station_distance_km": 1.0,
+      "station_direction": "East",
+      "current_temp": 3.5,
+      "observed_at": "2026-11-14T18:20:00+00:00",
+      "city_elev_m": 2353,
+      "station_elev_m": 2372,
+      "temp_at_city": 3.6
     },
     "simikot": {
       "city_id": "simikot",
@@ -565,22 +581,6 @@
       "city_elev_m": 215,
       "station_elev_m": 215,
       "temp_at_city": 19.1
-    },
-    "jumla": {
-      "city_id": "jumla",
-      "sunrise": "6:56:51 AM",
-      "sunset": "5:30:36 PM",
-      "station_id": "598",
-      "station_name": "Jumla Airport",
-      "station_lat": 29.27396667,
-      "station_lon": 82.19415,
-      "station_distance_km": 1.0,
-      "station_direction": "East",
-      "current_temp": 3.5,
-      "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 2353,
-      "station_elev_m": 2372,
-      "temp_at_city": 3.6
     },
     "hetauda": {
       "city_id": "hetauda",
@@ -630,6 +630,19 @@
       "station_elev_m": 79,
       "temp_at_city": 18.3
     },
+    "lahan": {
+      "city_id": "lahan",
+      "sunrise": "6:40:46 AM",
+      "sunset": "5:12:11 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "janakpur": {
       "city_id": "janakpur",
       "sunrise": "6:43:22 AM",
@@ -646,19 +659,6 @@
       "station_elev_m": 76,
       "temp_at_city": 19.6
     },
-    "lahan": {
-      "city_id": "lahan",
-      "sunrise": "6:40:46 AM",
-      "sunset": "5:12:11 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
     "siraha": {
       "city_id": "siraha",
       "sunrise": "6:42:06 AM",
@@ -671,22 +671,6 @@
       "station_direction": null,
       "current_temp": null,
       "observed_at": null
-    },
-    "biratnagar": {
-      "city_id": "biratnagar",
-      "sunrise": "6:37:27 AM",
-      "sunset": "5:09:16 PM",
-      "station_id": "288",
-      "station_name": "Biratnagar_Airport",
-      "station_lat": 26.483642,
-      "station_lon": 87.256456,
-      "station_distance_km": 3.77,
-      "station_direction": "North West",
-      "current_temp": 18.2,
-      "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 75,
-      "station_elev_m": 74,
-      "temp_at_city": 18.2
     },
     "dharan": {
       "city_id": "dharan",
@@ -703,6 +687,22 @@
       "city_elev_m": 367,
       "station_elev_m": 315,
       "temp_at_city": 19.4
+    },
+    "biratnagar": {
+      "city_id": "biratnagar",
+      "sunrise": "6:37:27 AM",
+      "sunset": "5:09:16 PM",
+      "station_id": "288",
+      "station_name": "Biratnagar_Airport",
+      "station_lat": 26.483642,
+      "station_lon": 87.256456,
+      "station_distance_km": 3.77,
+      "station_direction": "North West",
+      "current_temp": 18.2,
+      "observed_at": "2026-11-14T18:30:00+00:00",
+      "city_elev_m": 75,
+      "station_elev_m": 74,
+      "temp_at_city": 18.2
     },
     "itahari": {
       "city_id": "itahari",
@@ -733,35 +733,6 @@
       "current_temp": null,
       "observed_at": null
     },
-    "taplejung": {
-      "city_id": "taplejung",
-      "sunrise": "6:32:15 AM",
-      "sunset": "5:11:17 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "ilam": {
-      "city_id": "ilam",
-      "sunrise": "6:32:11 AM",
-      "sunset": "5:09:18 PM",
-      "station_id": "484",
-      "station_name": "Ilam Tea Estate",
-      "station_lat": 26.90963889,
-      "station_lon": 87.92308333,
-      "station_distance_km": 0.44,
-      "station_direction": "North West",
-      "current_temp": 15.0,
-      "observed_at": "2026-11-14T18:30:00+00:00",
-      "city_elev_m": 1165,
-      "station_elev_m": 1215,
-      "temp_at_city": 15.3
-    },
     "birtamod": {
       "city_id": "birtamod",
       "sunrise": "6:34:33 AM",
@@ -778,6 +749,19 @@
       "station_elev_m": 98,
       "temp_at_city": 17.7
     },
+    "taplejung": {
+      "city_id": "taplejung",
+      "sunrise": "6:32:15 AM",
+      "sunset": "5:11:17 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "kakarvitta": {
       "city_id": "kakarvitta",
       "sunrise": "6:33:47 AM",
@@ -793,6 +777,22 @@
       "city_elev_m": 125,
       "station_elev_m": 98,
       "temp_at_city": 17.7
+    },
+    "ilam": {
+      "city_id": "ilam",
+      "sunrise": "6:32:11 AM",
+      "sunset": "5:09:18 PM",
+      "station_id": "484",
+      "station_name": "Ilam Tea Estate",
+      "station_lat": 26.90963889,
+      "station_lon": 87.92308333,
+      "station_distance_km": 0.44,
+      "station_direction": "North West",
+      "current_temp": 15.0,
+      "observed_at": "2026-11-14T18:30:00+00:00",
+      "city_elev_m": 1165,
+      "station_elev_m": 1215,
+      "temp_at_city": 15.3
     },
     "phidim": {
       "city_id": "phidim",
@@ -869,6 +869,22 @@
       "city_elev_m": 3669,
       "station_elev_m": 2745
     },
+    "manang": {
+      "city_id": "manang",
+      "sunrise": "6:46:16 AM",
+      "sunset": "5:26:30 PM",
+      "station_id": "4672",
+      "station_name": "Humde Airport",
+      "station_lat": 28.639877,
+      "station_lon": 84.0889,
+      "station_distance_km": 7.66,
+      "station_direction": "South East",
+      "current_temp": -0.2,
+      "observed_at": "2026-11-14T18:20:00+00:00",
+      "city_elev_m": 3536,
+      "station_elev_m": 3397,
+      "temp_at_city": -1.1
+    },
     "okhaldhunga": {
       "city_id": "okhaldhunga",
       "sunrise": "6:36:51 AM",
@@ -897,22 +913,6 @@
       "city_elev_m": 1893,
       "station_elev_m": 1742,
       "temp_at_city": 11.2
-    },
-    "manang": {
-      "city_id": "manang",
-      "sunrise": "6:46:16 AM",
-      "sunset": "5:26:30 PM",
-      "station_id": "4672",
-      "station_name": "Humde Airport",
-      "station_lat": 28.639877,
-      "station_lon": 84.0889,
-      "station_distance_km": 7.66,
-      "station_direction": "South East",
-      "current_temp": -0.2,
-      "observed_at": "2026-11-14T18:20:00+00:00",
-      "city_elev_m": 3536,
-      "station_elev_m": 3397,
-      "temp_at_city": -1.1
     },
     "salleri": {
       "city_id": "salleri",
