@@ -782,13 +782,13 @@
       "station:Taplejung": 16.1
     },
     "2026-12-21": {
-      "city:kathmandu": 18.9,
+      "city:kathmandu": 19.0,
       "city:lalitpur": 18.9,
       "city:bhaktapur": 19.1,
       "city:kirtipur": 18.7,
       "city:banepa": 18.5,
       "city:dhulikhel": 18.3,
-      "city:pokhara": 18.5,
+      "city:pokhara": 18.8,
       "city:gorkha": 16.8,
       "city:bandipur": 18.7,
       "city:baglung": 21.1,
@@ -853,13 +853,13 @@
       "station:Taplejung": 16.6
     },
     "2026-12-22": {
-      "city:kathmandu": 19.7,
+      "city:kathmandu": 20.1,
       "city:lalitpur": 20.0,
       "city:bhaktapur": 19.8,
       "city:kirtipur": 19.8,
       "city:banepa": 19.1,
       "city:dhulikhel": 18.9,
-      "city:pokhara": 18.5,
+      "city:pokhara": 18.6,
       "city:gorkha": 16.2,
       "city:bandipur": 17.6,
       "city:baglung": 21.0,
@@ -924,5 +924,5 @@
       "station:Taplejung": 16.5
     }
   },
-  "updated_at": "2026-12-20T19:20:01Z"
+  "updated_at": "2026-12-20T21:06:37Z"
 }
