@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-20T15:28:41Z",
-  "forecast_made_at": "2026-12-20T13:16:06Z",
+  "updated_at": "2026-12-20T18:00:34Z",
+  "forecast_made_at": "2026-12-20T17:16:30Z",
   "city_id": "kakarvitta",
   "elevation_m": 132,
   "hourly": {
@@ -1055,7 +1055,7 @@
       25.6
     ],
     "temperature_2m_min": [
-      10.3,
+      10.7,
       10.1,
       10.3,
       12.7,

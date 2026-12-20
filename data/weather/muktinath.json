@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-20T15:28:41Z",
-  "forecast_made_at": "2026-12-20T13:16:06Z",
+  "updated_at": "2026-12-20T18:00:34Z",
+  "forecast_made_at": "2026-12-20T17:16:53Z",
   "city_id": "muktinath",
   "elevation_m": 3890,
   "hourly": {
@@ -1055,7 +1055,7 @@
       5.0
     ],
     "temperature_2m_min": [
-      -6.6,
+      -6.2,
       -7.3,
       -6.9,
       -6.2,
