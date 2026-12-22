@@ -738,6 +738,16 @@
     ],
     "mutualfund": [
       {
+        "symbol": "KEF2",
+        "company": "Kumari Equity Fund 2",
+        "units": "100000000",
+        "price": "10",
+        "openingDate": "2027-01-05",
+        "closingDate": "2027-01-08",
+        "status": "Coming Soon",
+        "manager": "Kumari Capital Limited"
+      },
+      {
         "symbol": "NGF",
         "company": "Nabil Growth Fund",
         "units": "100000000",
@@ -976,16 +986,6 @@
         "closingDate": "2024-12-26",
         "status": "Closed",
         "manager": "Garima Capital Limited"
-      },
-      {
-        "symbol": "MNMF1",
-        "company": "Muktinath Mutual Fund 1",
-        "units": "100000000",
-        "price": "10",
-        "openingDate": "2024-12-05",
-        "closingDate": "2024-12-10",
-        "status": "Closed",
-        "manager": "Muktinath Capital Limited"
       }
     ],
     "ipolocal": [
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-21T23:50:58Z"
+  "updated_at": "2026-12-22T04:28:58Z"
 }
