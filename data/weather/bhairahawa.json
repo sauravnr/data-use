@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-23T15:23:19Z",
-  "forecast_made_at": "2026-12-23T13:15:11Z",
+  "updated_at": "2026-12-23T16:55:44Z",
+  "forecast_made_at": "2026-12-23T13:14:36Z",
   "city_id": "bhairahawa",
   "elevation_m": 109,
   "hourly": {
@@ -1055,7 +1055,7 @@
       20.7
     ],
     "temperature_2m_min": [
-      11.3,
+      11.7,
       10.7,
       11.1,
       12.8,

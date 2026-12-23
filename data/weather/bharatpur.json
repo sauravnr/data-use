@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-23T15:23:19Z",
-  "forecast_made_at": "2026-12-23T13:15:12Z",
+  "updated_at": "2026-12-23T16:55:44Z",
+  "forecast_made_at": "2026-12-23T13:14:36Z",
   "city_id": "bharatpur",
   "elevation_m": 212,
   "hourly": {
@@ -1055,7 +1055,7 @@
       21.4
     ],
     "temperature_2m_min": [
-      9.3,
+      9.9,
       8.3,
       9.3,
       10.1,

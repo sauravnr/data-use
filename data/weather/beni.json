@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-23T15:23:19Z",
-  "forecast_made_at": "2026-12-23T13:15:11Z",
+  "updated_at": "2026-12-23T16:55:44Z",
+  "forecast_made_at": "2026-12-23T13:15:12Z",
   "city_id": "beni",
   "elevation_m": 910,
   "hourly": {
@@ -1055,7 +1055,7 @@
       20.2
     ],
     "temperature_2m_min": [
-      10.8,
+      11.1,
       10.0,
       14.6,
       14.6,
