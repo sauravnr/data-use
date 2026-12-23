@@ -1637,7 +1637,13 @@
       "fine_gold": 245100,
       "tejabi_gold": 244400,
       "silver": 3060
+    },
+    {
+      "date": "2026-12-23",
+      "fine_gold": 245100,
+      "tejabi_gold": 244400,
+      "silver": 3060
     }
   ],
-  "updated_at": "2026-12-22T20:03:29Z"
+  "updated_at": "2026-12-23T01:49:37Z"
 }
