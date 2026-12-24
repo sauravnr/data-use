@@ -1001,7 +1001,7 @@
       "city:kirtipur": 21.3,
       "city:banepa": 22.3,
       "city:dhulikhel": 22.1,
-      "city:pokhara": 19.9,
+      "city:pokhara": 19.8,
       "city:gorkha": 17.6,
       "city:bandipur": 18.5,
       "city:baglung": 23.6,
@@ -1072,7 +1072,7 @@
       "city:kirtipur": 22.5,
       "city:banepa": 23.7,
       "city:dhulikhel": 23.5,
-      "city:pokhara": 20.9,
+      "city:pokhara": 20.6,
       "city:gorkha": 18.5,
       "city:bandipur": 19.4,
       "city:baglung": 24.9,
@@ -1137,5 +1137,5 @@
       "station:Taplejung": 20.1
     }
   },
-  "updated_at": "2026-12-24T01:27:25Z"
+  "updated_at": "2026-12-24T02:01:00Z"
 }
