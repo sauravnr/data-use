@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-25T16:55:41Z",
-  "forecast_made_at": "2026-12-25T13:23:23Z",
+  "updated_at": "2026-12-25T17:59:13Z",
+  "forecast_made_at": "2026-12-25T17:21:17Z",
   "city_id": "jumla",
   "elevation_m": 2349,
   "hourly": {
@@ -1056,7 +1056,7 @@
     ],
     "temperature_2m_min": [
       2.3,
-      2.3,
+      3.3,
       0.2,
       -0.2,
       -4.9,
