@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-25T15:43:17Z",
-  "forecast_made_at": "2026-12-25T13:23:22Z",
+  "updated_at": "2026-12-25T16:55:41Z",
+  "forecast_made_at": "2026-12-25T13:23:11Z",
   "city_id": "namche",
   "elevation_m": 3388,
   "hourly": {
@@ -1055,7 +1055,7 @@
       6.4
     ],
     "temperature_2m_min": [
-      -5.3,
+      -5.2,
       -5.3,
       -1.6,
       -7.3,

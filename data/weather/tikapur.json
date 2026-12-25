@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-25T15:43:17Z",
-  "forecast_made_at": "2026-12-25T13:23:22Z",
+  "updated_at": "2026-12-25T16:55:41Z",
+  "forecast_made_at": "2026-12-25T13:23:23Z",
   "city_id": "tikapur",
   "elevation_m": 158,
   "hourly": {
@@ -1055,7 +1055,7 @@
       17.0
     ],
     "temperature_2m_min": [
-      11.9,
+      12.3,
       11.4,
       11.2,
       10.5,
