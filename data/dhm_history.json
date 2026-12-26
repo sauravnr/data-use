@@ -1,28 +1,5 @@
 {
   "days": {
-    "2026-12-08": {
-      "Dadeldhura": 16.3,
-      "Dipayal": 22.6,
-      "Dhangadi": 23.1,
-      "Birendranagar": 21.2,
-      "Nepalgunj": 22.5,
-      "Jumla": 17.2,
-      "Ghorahi": 22.3,
-      "Pokhara": 19.6,
-      "Bhairahawa": 23.3,
-      "Simara": 21.4,
-      "Kathmandu": 17.3,
-      "Okhaldhunga": 16.8,
-      "Dhankuta": 20.2,
-      "Biratnagar": 22.2,
-      "Jomsom": 11.6,
-      "Dharan": 21.5,
-      "Janakpur": 23.9,
-      "Jiri": 15.7,
-      "Taplejung": 14.9,
-      "Chandragadi Airport": 20.5,
-      "Lumle": 15
-    },
     "2026-12-09": {
       "Dadeldhura": 18.8,
       "Dipayal": 24,
@@ -319,6 +296,29 @@
       "Taplejung": 17.7,
       "Chandragadi Airport": 28.4,
       "Lumle": 21.3
+    },
+    "2026-12-26": {
+      "Dadeldhura": 20.2,
+      "Dipayal": 21.5,
+      "Dhangadi": 24.8,
+      "Birendranagar": 23.7,
+      "Nepalgunj": 23.4,
+      "Jumla": 20.5,
+      "Ghorahi": 22.8,
+      "Pokhara": 19,
+      "Bhairahawa": 25,
+      "Simara": 27.8,
+      "Kathmandu": 22,
+      "Okhaldhunga": 19,
+      "Dhankuta": 24.4,
+      "Biratnagar": 28.5,
+      "Jomsom": 16.4,
+      "Dharan": 26.5,
+      "Janakpur": 27,
+      "Jiri": 24,
+      "Taplejung": 18.4,
+      "Chandragadi Airport": 28.6,
+      "Lumle": 21.1
     }
   },
   "stations": {
