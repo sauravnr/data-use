@@ -1,6 +1,6 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-26T15:57:59Z",
+  "updated_at": "2026-12-26T17:01:00Z",
   "forecast_made_at": "2026-12-26T13:17:28Z",
   "city_id": "manang",
   "elevation_m": 3528,
@@ -1055,7 +1055,7 @@
       -8.6
     ],
     "temperature_2m_min": [
-      -6.2,
+      -5.6,
       -6.2,
       -8.8,
       -13.1,
