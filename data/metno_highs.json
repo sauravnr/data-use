@@ -1214,7 +1214,7 @@
       "city:kirtipur": 20.6,
       "city:banepa": 20.7,
       "city:dhulikhel": 20.5,
-      "city:pokhara": 18.7,
+      "city:pokhara": 18.5,
       "city:gorkha": 16.1,
       "city:bandipur": 17.1,
       "city:baglung": 23.1,
@@ -1266,7 +1266,7 @@
       "station:Dharan": 22.4,
       "station:Dipayal": 17.2,
       "station:Ghorahi": 20.1,
-      "station:Janakpur": 23.9,
+      "station:Janakpur": 23.0,
       "station:Jiri": 18.2,
       "station:Jomsom": 5.3,
       "station:Jumla": 8.2,
@@ -1279,5 +1279,5 @@
       "station:Taplejung": 18.2
     }
   },
-  "updated_at": "2026-12-26T07:16:24Z"
+  "updated_at": "2026-12-26T08:02:12Z"
 }
