@@ -1,7 +1,7 @@
 {
   "currency": "NPR",
   "unit_default": "per kg",
-  "count": 115,
+  "count": 116,
   "items": [
     {
       "name_ne": "गोलभेडा ठूलो(नेपाली)",
@@ -26,26 +26,34 @@
       "name_en": "Tomato, small (local)",
       "unit": "के.जी.",
       "min": 30.0,
-      "max": 45.0,
-      "avg": 36.25,
+      "max": 40.0,
+      "avg": 34.38,
       "prev": 36.25
     },
     {
       "name_ne": "गोलभेडा सानो(टनेल)",
       "name_en": "Tomato, small (tunnel)",
       "unit": "के.जी.",
-      "min": 40.0,
-      "max": 60.0,
-      "avg": 49.17,
+      "min": 35.0,
+      "max": 55.0,
+      "avg": 45.63,
       "prev": 49.17
+    },
+    {
+      "name_ne": "गोलभेडा सानो(भारतीय)",
+      "name_en": "Tomato, small (Indian)",
+      "unit": "के.जी.",
+      "min": 35.0,
+      "max": 50.0,
+      "avg": 42.5
     },
     {
       "name_ne": "गोलभेडा सानो(तराई)",
       "name_en": "Tomato, small (Terai)",
       "unit": "के.जी.",
-      "min": 40.0,
-      "max": 60.0,
-      "avg": 48.33,
+      "min": 35.0,
+      "max": 55.0,
+      "avg": 45.0,
       "prev": 48.33
     },
     {
@@ -72,7 +80,7 @@
       "unit": "के.जी.",
       "min": 26.0,
       "max": 30.0,
-      "avg": 28.17,
+      "avg": 27.67,
       "prev": 28.17
     },
     {
@@ -81,26 +89,26 @@
       "unit": "के.जी.",
       "min": 30.0,
       "max": 35.0,
-      "avg": 32.5,
+      "avg": 32.17,
       "prev": 32.5
     },
     {
       "name_ne": "प्याज सुकेको (भारतीय)",
       "name_en": "Onion, dry (Indian)",
       "unit": "के.जी.",
-      "min": 48.0,
-      "max": 52.0,
-      "avg": 50.0,
+      "min": 46.0,
+      "max": 50.0,
+      "avg": 48.57,
       "prev": 50.0
     },
     {
       "name_ne": "गाजर(लोकल)",
       "name_en": "Carrot (local)",
       "unit": "के.जी.",
-      "min": 80.0,
+      "min": 90.0,
       "max": 100.0,
-      "avg": 91.25,
-      "prev": 92.5
+      "avg": 95.0,
+      "prev": 91.25
     },
     {
       "name_ne": "गाजर(तराई)",
@@ -112,39 +120,30 @@
       "prev": 65.0
     },
     {
-      "name_ne": "बन्दा(लोकल)",
-      "name_en": "Cabbage (local)",
-      "unit": "के.जी.",
-      "min": 20.0,
-      "max": 30.0,
-      "avg": 25.0,
-      "prev": 25.0
-    },
-    {
       "name_ne": "काउली स्थानिय",
       "name_en": "Cauliflower (local)",
       "unit": "के.जी.",
-      "min": 55.0,
-      "max": 65.0,
-      "avg": 60.0,
-      "prev": 66.0
+      "min": 50.0,
+      "max": 60.0,
+      "avg": 56.67,
+      "prev": 60.0
     },
     {
       "name_ne": "स्थानीय काउली(ज्यापु)",
       "name_en": "Cauliflower (Jyapu)",
       "unit": "के.जी.",
-      "min": 80.0,
-      "max": 90.0,
-      "avg": 85.0,
+      "min": 70.0,
+      "max": 80.0,
+      "avg": 76.67,
       "prev": 85.0
     },
     {
       "name_ne": "काउली तराई",
       "name_en": "Cauliflower (Terai)",
       "unit": "के.जी.",
-      "min": 50.0,
-      "max": 60.0,
-      "avg": 55.0,
+      "min": 45.0,
+      "max": 55.0,
+      "avg": 50.0,
       "prev": 55.0
     },
     {
@@ -178,28 +177,28 @@
       "name_ne": "भन्टा डल्लो",
       "name_en": "Eggplant, round",
       "unit": "के.जी.",
-      "min": 80.0,
-      "max": 90.0,
-      "avg": 85.0,
+      "min": 70.0,
+      "max": 80.0,
+      "avg": 75.0,
       "prev": 85.0
     },
     {
       "name_ne": "बोडी(तने)",
       "name_en": "Long beans (bodi)",
       "unit": "के.जी.",
-      "min": 100.0,
+      "min": 90.0,
       "max": 110.0,
       "avg": 102.5,
-      "prev": 95.0
+      "prev": 102.5
     },
     {
       "name_ne": "मकै बोडी",
       "name_en": "Short beans (makai bodi)",
       "unit": "के.जी.",
-      "min": 60.0,
-      "max": 70.0,
-      "avg": 64.0,
-      "prev": 70.0
+      "min": 70.0,
+      "max": 80.0,
+      "avg": 75.0,
+      "prev": 64.0
     },
     {
       "name_ne": "मटरकोशा",
@@ -207,8 +206,8 @@
       "unit": "के.जी.",
       "min": 90.0,
       "max": 120.0,
-      "avg": 107.5,
-      "prev": 110.0
+      "avg": 106.67,
+      "prev": 107.5
     },
     {
       "name_ne": "घिउ सिमी(लोकल)",
@@ -265,6 +264,14 @@
       "prev": 75.0
     },
     {
+      "name_ne": "परवर(लोकल)",
+      "name_en": "Pointed gourd (local)",
+      "unit": "के.जी.",
+      "min": 120.0,
+      "max": 140.0,
+      "avg": 130.0
+    },
+    {
       "name_ne": "परवर(तराई)",
       "name_en": "Pointed gourd (Terai)",
       "unit": "के.जी.",
@@ -316,7 +323,7 @@
       "min": 100.0,
       "max": 120.0,
       "avg": 110.0,
-      "prev": 100.0
+      "prev": 110.0
     },
     {
       "name_ne": "सखरखण्ड",
@@ -349,9 +356,9 @@
       "name_ne": "स्कूस",
       "name_en": "Chayote (iskus)",
       "unit": "के.जी.",
-      "min": 15.0,
+      "min": 20.0,
       "max": 25.0,
-      "avg": 21.25,
+      "avg": 22.5,
       "prev": 21.25
     },
     {
@@ -360,8 +367,8 @@
       "unit": "के.जी.",
       "min": 60.0,
       "max": 100.0,
-      "avg": 83.75,
-      "prev": 85.0
+      "avg": 76.67,
+      "prev": 83.75
     },
     {
       "name_ne": "पालूगो साग",
@@ -422,27 +429,27 @@
       "name_en": "Yam (tarul)",
       "unit": "के.जी.",
       "min": 60.0,
-      "max": 70.0,
-      "avg": 65.0,
-      "prev": 70.0
+      "max": 80.0,
+      "avg": 70.0,
+      "prev": 65.0
     },
     {
       "name_ne": "च्याउ(कन्य)",
       "name_en": "Oyster mushroom (kanya)",
       "unit": "के.जी.",
-      "min": 200.0,
-      "max": 250.0,
-      "avg": 225.0,
+      "min": 180.0,
+      "max": 220.0,
+      "avg": 200.0,
       "prev": 225.0
     },
     {
       "name_ne": "च्याउ(डल्ले)",
       "name_en": "Button mushroom",
       "unit": "के.जी.",
-      "min": 350.0,
-      "max": 400.0,
-      "avg": 387.5,
-      "prev": 425.0
+      "min": 300.0,
+      "max": 350.0,
+      "avg": 333.33,
+      "prev": 387.5
     },
     {
       "name_ne": "राजा च्याउ",
@@ -466,9 +473,9 @@
       "name_ne": "ब्रोकाउली",
       "name_en": "Broccoli",
       "unit": "के.जी.",
-      "min": 100.0,
-      "max": 120.0,
-      "avg": 110.0,
+      "min": 80.0,
+      "max": 100.0,
+      "avg": 95.0,
       "prev": 110.0
     },
     {
@@ -548,8 +555,8 @@
       "name_en": "Turnip",
       "unit": "के.जी.",
       "min": 80.0,
-      "max": 100.0,
-      "avg": 90.0,
+      "max": 120.0,
+      "avg": 100.0,
       "prev": 90.0
     },
     {
@@ -736,10 +743,10 @@
       "name_ne": "काक्रो(लोकल)",
       "name_en": "Cucumber (local)",
       "unit": "के.जी.",
-      "min": 110.0,
-      "max": 130.0,
-      "avg": 123.89,
-      "prev": 125.0
+      "min": 100.0,
+      "max": 120.0,
+      "avg": 116.0,
+      "prev": 123.89
     },
     {
       "name_ne": "काक्रो(हाइब्रीड)",
@@ -754,10 +761,10 @@
       "name_ne": "काक्रो(लोकलक्रस)",
       "name_en": "Cucumber (local cross)",
       "unit": "के.जी.",
-      "min": 110.0,
-      "max": 130.0,
-      "avg": 123.75,
-      "prev": 125.0
+      "min": 100.0,
+      "max": 120.0,
+      "avg": 116.0,
+      "prev": 123.75
     },
     {
       "name_ne": "निबुवा",
@@ -808,9 +815,9 @@
       "name_ne": "लप्सी",
       "name_en": "Lapsi (hog plum)",
       "unit": "के.जी.",
-      "min": 90.0,
-      "max": 100.0,
-      "avg": 95.0,
+      "min": 100.0,
+      "max": 120.0,
+      "avg": 110.0,
       "prev": 95.0
     },
     {
@@ -907,19 +914,19 @@
       "name_ne": "खुर्सानी हरियो(लाम्चो)",
       "name_en": "Green chili (long)",
       "unit": "के.जी.",
-      "min": 50.0,
+      "min": 60.0,
       "max": 70.0,
-      "avg": 61.67,
-      "prev": 60.0
+      "avg": 62.5,
+      "prev": 61.67
     },
     {
       "name_ne": "खुर्सानी हरियो(बुलेट)",
       "name_en": "Green chili (bullet)",
       "unit": "के.जी.",
-      "min": 70.0,
+      "min": 80.0,
       "max": 90.0,
-      "avg": 81.67,
-      "prev": 80.0
+      "avg": 83.33,
+      "prev": 81.67
     },
     {
       "name_ne": "खुर्सानी हरियो(माछे)",
@@ -943,9 +950,9 @@
       "name_ne": "भेडे खु्र्सानी",
       "name_en": "Capsicum",
       "unit": "के.जी.",
-      "min": 90.0,
-      "max": 100.0,
-      "avg": 95.0,
+      "min": 80.0,
+      "max": 90.0,
+      "avg": 85.0,
       "prev": 95.0
     },
     {
@@ -972,8 +979,8 @@
       "unit": "के.जी.",
       "min": 240.0,
       "max": 260.0,
-      "avg": 254.0,
-      "prev": 251.67
+      "avg": 251.67,
+      "prev": 254.0
     },
     {
       "name_ne": "लसुन सुकेको नेपाली",
@@ -1040,7 +1047,7 @@
     }
   ],
   "source": "Kalimati Market",
-  "updated_at": "2026-12-26T17:00:09Z",
-  "price_date": "2026-12-26",
-  "prev_date": "2026-12-25"
+  "updated_at": "2026-12-27T07:53:17Z",
+  "price_date": "2026-12-27",
+  "prev_date": "2026-12-26"
 }
