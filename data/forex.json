@@ -1,6 +1,6 @@
 {
   "currency": "NPR",
-  "as_of_date": "2026-12-26",
+  "as_of_date": "2026-12-27",
   "rates": [
     {
       "iso3": "INR",
@@ -202,5 +202,5 @@
     }
   ],
   "source": "NRB",
-  "updated_at": "2026-12-26T21:07:07Z"
+  "updated_at": "2026-12-27T01:03:59Z"
 }
