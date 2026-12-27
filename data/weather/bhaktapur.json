@@ -1,6 +1,6 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-27T14:54:54Z",
+  "updated_at": "2026-12-27T16:09:26Z",
   "forecast_made_at": "2026-12-27T13:15:33Z",
   "city_id": "bhaktapur",
   "elevation_m": 1323,
@@ -1055,7 +1055,7 @@
       20.3
     ],
     "temperature_2m_min": [
-      12.5,
+      12.9,
       10.0,
       8.1,
       7.8,
