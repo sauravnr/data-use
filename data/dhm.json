@@ -1,6 +1,6 @@
 {
   "source": "DHM Nepal",
-  "updated_at": "2026-12-29T17:36:43Z",
+  "updated_at": "2026-12-29T21:57:18Z",
   "issue_date": "2026-12-29T12:00:00.000Z",
   "observations": [
     {
@@ -207,36 +207,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "kathmandu": {
-      "city_id": "kathmandu",
-      "sunrise": "6:47:11 AM",
-      "sunset": "5:24:07 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "lalitpur": {
-      "city_id": "lalitpur",
-      "sunrise": "6:47:03 AM",
-      "sunset": "5:24:17 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "gorkha": {
-      "city_id": "gorkha",
-      "sunrise": "6:50:39 AM",
-      "sunset": "5:26:10 PM",
+    "pokhara": {
+      "city_id": "pokhara",
+      "sunrise": "6:54:47 AM",
+      "sunset": "5:27:13 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -259,32 +233,6 @@
       "current_temp": null,
       "observed_at": null
     },
-    "bhaktapur": {
-      "city_id": "bhaktapur",
-      "sunrise": "6:46:36 AM",
-      "sunset": "5:23:50 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "pokhara": {
-      "city_id": "pokhara",
-      "sunrise": "6:54:47 AM",
-      "sunset": "5:27:13 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
     "dhulikhel": {
       "city_id": "dhulikhel",
       "sunrise": "6:45:38 AM",
@@ -298,10 +246,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "bandipur": {
-      "city_id": "bandipur",
-      "sunrise": "6:52:09 AM",
-      "sunset": "5:26:25 PM",
+    "kathmandu": {
+      "city_id": "kathmandu",
+      "sunrise": "6:47:11 AM",
+      "sunset": "5:24:07 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -311,10 +259,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "baglung": {
-      "city_id": "baglung",
-      "sunrise": "6:55:51 AM",
-      "sunset": "5:29:22 PM",
+    "gorkha": {
+      "city_id": "gorkha",
+      "sunrise": "6:50:39 AM",
+      "sunset": "5:26:10 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -324,10 +272,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "syangja": {
-      "city_id": "syangja",
-      "sunrise": "6:54:08 AM",
-      "sunset": "5:28:49 PM",
+    "bhaktapur": {
+      "city_id": "bhaktapur",
+      "sunrise": "6:46:36 AM",
+      "sunset": "5:23:50 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -337,23 +285,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "lumbini": {
-      "city_id": "lumbini",
-      "sunrise": "6:59:25 AM",
-      "sunset": "5:28:15 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "tansen": {
-      "city_id": "tansen",
-      "sunrise": "6:54:44 AM",
-      "sunset": "5:30:46 PM",
+    "lalitpur": {
+      "city_id": "lalitpur",
+      "sunrise": "6:47:03 AM",
+      "sunset": "5:24:17 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -389,10 +324,75 @@
       "current_temp": null,
       "observed_at": null
     },
+    "lumbini": {
+      "city_id": "lumbini",
+      "sunrise": "6:59:25 AM",
+      "sunset": "5:28:15 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "bhairahawa": {
       "city_id": "bhairahawa",
       "sunrise": "6:58:43 AM",
       "sunset": "5:27:35 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "syangja": {
+      "city_id": "syangja",
+      "sunrise": "6:54:08 AM",
+      "sunset": "5:28:49 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "baglung": {
+      "city_id": "baglung",
+      "sunrise": "6:55:51 AM",
+      "sunset": "5:29:22 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "tansen": {
+      "city_id": "tansen",
+      "sunrise": "6:54:44 AM",
+      "sunset": "5:30:46 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "bandipur": {
+      "city_id": "bandipur",
+      "sunrise": "6:52:09 AM",
+      "sunset": "5:26:25 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -415,62 +415,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "kapilvastu": {
-      "city_id": "kapilvastu",
-      "sunrise": "7:00:27 AM",
-      "sunset": "5:29:03 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "dhangadhi": {
-      "city_id": "dhangadhi",
-      "sunrise": "7:12:16 AM",
-      "sunset": "5:36:58 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "simikot": {
-      "city_id": "simikot",
-      "sunrise": "7:03:08 AM",
-      "sunset": "5:36:11 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "jumla": {
-      "city_id": "jumla",
-      "sunrise": "7:00:48 AM",
-      "sunset": "5:35:37 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "tikapur": {
-      "city_id": "tikapur",
-      "sunrise": "7:09:51 AM",
-      "sunset": "5:35:03 PM",
+    "birendranagar": {
+      "city_id": "birendranagar",
+      "sunrise": "7:05:27 AM",
+      "sunset": "5:35:23 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -493,10 +441,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "birendranagar": {
-      "city_id": "birendranagar",
-      "sunrise": "7:05:27 AM",
-      "sunset": "5:35:23 PM",
+    "tikapur": {
+      "city_id": "tikapur",
+      "sunrise": "7:09:51 AM",
+      "sunset": "5:35:03 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -506,23 +454,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "hetauda": {
-      "city_id": "hetauda",
-      "sunrise": "6:50:14 AM",
-      "sunset": "5:23:24 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "birgunj": {
-      "city_id": "birgunj",
-      "sunrise": "6:52:04 AM",
-      "sunset": "5:22:46 PM",
+    "dhangadhi": {
+      "city_id": "dhangadhi",
+      "sunrise": "7:12:16 AM",
+      "sunset": "5:36:58 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -545,36 +480,49 @@
       "current_temp": null,
       "observed_at": null
     },
+    "jumla": {
+      "city_id": "jumla",
+      "sunrise": "7:00:48 AM",
+      "sunset": "5:35:37 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "kapilvastu": {
+      "city_id": "kapilvastu",
+      "sunrise": "7:00:27 AM",
+      "sunset": "5:29:03 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "simikot": {
+      "city_id": "simikot",
+      "sunrise": "7:03:08 AM",
+      "sunset": "5:36:11 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "rajbiraj": {
       "city_id": "rajbiraj",
       "sunrise": "6:43:37 AM",
       "sunset": "5:16:16 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "janakpur": {
-      "city_id": "janakpur",
-      "sunrise": "6:47:22 AM",
-      "sunset": "5:19:07 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "biratnagar": {
-      "city_id": "biratnagar",
-      "sunrise": "6:41:28 AM",
-      "sunset": "5:14:14 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -610,10 +558,75 @@
       "current_temp": null,
       "observed_at": null
     },
+    "birgunj": {
+      "city_id": "birgunj",
+      "sunrise": "6:52:04 AM",
+      "sunset": "5:22:46 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "janakpur": {
+      "city_id": "janakpur",
+      "sunrise": "6:47:22 AM",
+      "sunset": "5:19:07 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "biratnagar": {
+      "city_id": "biratnagar",
+      "sunrise": "6:41:28 AM",
+      "sunset": "5:14:14 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "dharan": {
       "city_id": "dharan",
       "sunrise": "6:40:14 AM",
       "sunset": "5:15:25 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "hetauda": {
+      "city_id": "hetauda",
+      "sunrise": "6:50:14 AM",
+      "sunset": "5:23:24 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "birtamod": {
+      "city_id": "birtamod",
+      "sunrise": "6:38:33 AM",
+      "sunset": "5:11:26 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -649,45 +662,6 @@
       "current_temp": null,
       "observed_at": null
     },
-    "birtamod": {
-      "city_id": "birtamod",
-      "sunrise": "6:38:33 AM",
-      "sunset": "5:11:26 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "kakarvitta": {
-      "city_id": "kakarvitta",
-      "sunrise": "6:37:47 AM",
-      "sunset": "5:10:47 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "phidim": {
-      "city_id": "phidim",
-      "sunrise": "6:37:18 AM",
-      "sunset": "5:14:34 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
     "taplejung": {
       "city_id": "taplejung",
       "sunrise": "6:36:15 AM",
@@ -714,6 +688,19 @@
       "current_temp": null,
       "observed_at": null
     },
+    "kakarvitta": {
+      "city_id": "kakarvitta",
+      "sunrise": "6:37:47 AM",
+      "sunset": "5:10:47 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
     "namche": {
       "city_id": "namche",
       "sunrise": "6:38:10 AM",
@@ -727,23 +714,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "lukla": {
-      "city_id": "lukla",
-      "sunrise": "6:38:26 AM",
-      "sunset": "5:21:36 PM",
-      "station_id": null,
-      "station_name": null,
-      "station_lat": null,
-      "station_lon": null,
-      "station_distance_km": null,
-      "station_direction": null,
-      "current_temp": null,
-      "observed_at": null
-    },
-    "jomsom": {
-      "city_id": "jomsom",
-      "sunrise": "6:52:53 AM",
-      "sunset": "5:31:08 PM",
+    "phidim": {
+      "city_id": "phidim",
+      "sunrise": "6:37:18 AM",
+      "sunset": "5:14:34 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -766,10 +740,10 @@
       "current_temp": null,
       "observed_at": null
     },
-    "manang": {
-      "city_id": "manang",
-      "sunrise": "6:50:15 AM",
-      "sunset": "5:31:31 PM",
+    "jomsom": {
+      "city_id": "jomsom",
+      "sunrise": "6:52:53 AM",
+      "sunset": "5:31:08 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -779,10 +753,23 @@
       "current_temp": null,
       "observed_at": null
     },
-    "charikot": {
-      "city_id": "charikot",
-      "sunrise": "6:42:50 AM",
-      "sunset": "5:22:37 PM",
+    "okhaldhunga": {
+      "city_id": "okhaldhunga",
+      "sunrise": "6:40:51 AM",
+      "sunset": "5:21:02 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "lukla": {
+      "city_id": "lukla",
+      "sunrise": "6:38:26 AM",
+      "sunset": "5:21:36 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
@@ -805,10 +792,23 @@
       "current_temp": null,
       "observed_at": null
     },
-    "okhaldhunga": {
-      "city_id": "okhaldhunga",
-      "sunrise": "6:40:51 AM",
-      "sunset": "5:21:02 PM",
+    "charikot": {
+      "city_id": "charikot",
+      "sunrise": "6:42:50 AM",
+      "sunset": "5:22:37 PM",
+      "station_id": null,
+      "station_name": null,
+      "station_lat": null,
+      "station_lon": null,
+      "station_distance_km": null,
+      "station_direction": null,
+      "current_temp": null,
+      "observed_at": null
+    },
+    "manang": {
+      "city_id": "manang",
+      "sunrise": "6:50:15 AM",
+      "sunset": "5:31:31 PM",
       "station_id": null,
       "station_name": null,
       "station_lat": null,
