@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-29T14:03:38Z",
-  "forecast_made_at": "2026-12-29T13:33:20Z",
+  "updated_at": "2026-12-29T17:33:26Z",
+  "forecast_made_at": "2026-12-29T13:33:21Z",
   "city_id": "kathmandu",
   "elevation_m": 1317,
   "hourly": {
@@ -1055,7 +1055,7 @@
       20.0
     ],
     "temperature_2m_min": [
-      10.6,
+      11.3,
       8.8,
       8.0,
       8.4,

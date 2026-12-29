@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-29T14:03:39Z",
-  "forecast_made_at": "2026-12-29T13:33:21Z",
+  "updated_at": "2026-12-29T17:33:26Z",
+  "forecast_made_at": "2026-12-29T17:18:04Z",
   "city_id": "pokhara",
   "elevation_m": 832,
   "hourly": {
@@ -1055,7 +1055,7 @@
       19.2
     ],
     "temperature_2m_min": [
-      7.6,
+      9.8,
       7.0,
       8.3,
       7.4,
