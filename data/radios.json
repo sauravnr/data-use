@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-28",
+  "version": 10,
+  "updatedAt": "2026-12-29",
   "stations": [
     {
       "id": "radio-nepal",
@@ -1334,6 +1334,26 @@
       "place": [
         "बुटवल",
         "Butwal"
+      ]
+    },
+    {
+      "id": "grace-fm",
+      "name": "Grace FM",
+      "nepali": "ग्रेस एफएम",
+      "frequency": "107.6 MHz",
+      "tags": [
+        "news",
+        "regional"
+      ],
+      "stream": "https://live.itech.host:9418/stream",
+      "logo": "https://cdn.jsdelivr.net/gh/sauravnr/data-use@3f64c973/images/radios/grace-fm.webp",
+      "website": "gracefm.com.np",
+      "alt": [
+        "http://live.itechnepal.com:9413/stream"
+      ],
+      "place": [
+        "भक्तपुर",
+        "Bhaktapur"
       ]
     },
     {
