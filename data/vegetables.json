@@ -1,7 +1,7 @@
 {
   "currency": "NPR",
   "unit_default": "per kg",
-  "count": 117,
+  "count": 118,
   "items": [
     {
       "name_ne": "गोलभेडा ठूलो(नेपाली)",
@@ -830,6 +830,14 @@
       "prev": 225.0
     },
     {
+      "name_ne": "लप्सी",
+      "name_en": "Lapsi (hog plum)",
+      "unit": "के.जी.",
+      "min": 100.0,
+      "max": 120.0,
+      "avg": 110.0
+    },
+    {
       "name_ne": "स्ट्रबेरी भुईऐसेलु",
       "name_en": "Strawberry",
       "unit": "के.जी.",
@@ -1056,7 +1064,7 @@
     }
   ],
   "source": "Kalimati Market",
-  "updated_at": "2026-12-30T02:19:22Z",
+  "updated_at": "2026-12-30T08:54:09Z",
   "price_date": "2026-12-30",
   "prev_date": "2026-12-29"
 }

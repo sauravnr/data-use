@@ -990,6 +990,16 @@
     ],
     "ipolocal": [
       {
+        "symbol": "NCAGRO",
+        "company": "NC Agro  Tech Industries Limited",
+        "units": "506250",
+        "price": "100",
+        "openingDate": "2027-01-12",
+        "closingDate": "2027-01-26",
+        "status": "Coming Soon",
+        "manager": "Global IME Capital Limited"
+      },
+      {
         "symbol": "AELTD",
         "company": "Aashutosh Energy Limited",
         "units": "600000",
@@ -1228,16 +1238,6 @@
         "closingDate": "2025-08-11",
         "status": "Closed",
         "manager": "Himalayan Capital Limited"
-      },
-      {
-        "symbol": "MABEL",
-        "company": "Mabilung Energy Limited",
-        "units": "385824",
-        "price": "100",
-        "openingDate": "2025-07-06",
-        "closingDate": "2025-07-20",
-        "status": "Closed",
-        "manager": "LS Capital Limited"
       }
     ],
     "bondsAndDeb": [
@@ -1494,6 +1494,16 @@
     ],
     "ipomigrant": [
       {
+        "symbol": "NCAGRO",
+        "company": "NC Agro  Tech Industries Limited",
+        "units": "202500",
+        "price": "100",
+        "openingDate": "2027-01-12",
+        "closingDate": "2027-01-18",
+        "status": "Coming Soon",
+        "manager": "Global IME Capital Limited"
+      },
+      {
         "symbol": "AELTD",
         "company": "Aashutosh Energy Limited",
         "units": "60000",
@@ -1732,19 +1742,9 @@
         "closingDate": "2025-12-11",
         "status": "Closed",
         "manager": "Global IME Capital Ltd"
-      },
-      {
-        "symbol": "SOHL",
-        "company": "Solu Hydropower Limited",
-        "units": "1000000",
-        "price": "100",
-        "openingDate": "2025-11-23",
-        "closingDate": "2025-11-26",
-        "status": "Closed",
-        "manager": "Nabil Investment Banking Limited"
       }
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-30T02:19:27Z"
+  "updated_at": "2026-12-30T08:54:54Z"
 }
