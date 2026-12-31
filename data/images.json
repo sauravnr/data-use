@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-17",
+  "version": 7,
+  "updatedAt": "2026-12-31",
   "images": {
     "achala-saptami": "images/achala-saptami-b969227d.webp",
     "adhikmas-samapti": "images/adhikmas-samapti-247053f4.webp",
@@ -17,6 +17,7 @@
     "kavi-siromani-lekhnath-jayanti": "images/kavi-siromani-lekhnath-jayanti-d027b11a.webp",
     "matsya-jayanti-vrata": "images/matsya-jayanti-vrata-01ae9dd0.webp",
     "national-unity-day": "images/national-unity-day-e6c049e4.webp",
+    "new-year-2027": "images/new-year-2027-0cb5852f.webp",
     "ramadan": "images/ramadan-68ee2c51.webp",
     "seto-machhindranath-rath-yatra": "images/seto-machhindranath-rath-yatra-5cb123e0.webp",
     "uttarayan-arambha": "images/uttarayan-arambha-bd1dca0f.webp"

@@ -1,6 +1,31 @@
 {
-  "version": 10,
-  "updatedAt": "2026-11-18",
-  "items": [],
-  "signature": "b1/V+tzumpnuI7bUmn+uzX/sL678f/hvDXuMOGSiy4Zu2ru3swgKVD3ymrtGhnAXpkfNGopMUdJ/D0vAwDMNBA=="
+  "version": 11,
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "id": "new-year-2027-ne",
+      "kind": "popup",
+      "style": "picture",
+      "lang": "ne",
+      "start": "2083-09-17",
+      "end": "2083-09-17",
+      "title": {
+        "ne": "नयाँ वर्ष 2027 को हार्दिक मंगलमय शुभकामना"
+      },
+      "image": "images/banners/new-year-2027-everest-ne.webp"
+    },
+    {
+      "id": "new-year-2027-en",
+      "kind": "popup",
+      "style": "picture",
+      "lang": "en",
+      "start": "2083-09-17",
+      "end": "2083-09-17",
+      "title": {
+        "en": "Happy New Year 2027"
+      },
+      "image": "images/banners/new-year-2027-everest-en.webp"
+    }
+  ],
+  "signature": "y2MRPzch9+qFcoc353HmepoKQvcEMe8oorfzZI746VcwtWe7QXd23nBv+BdPakYXGwQY7fDTatWni2FNV3meDg=="
 }
