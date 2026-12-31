@@ -1,6 +1,31 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-17",
-  "items": [],
-  "signature": "/hX0T2fN3eQXPnSaz4RDCJLMNPRoAHpk17MgoqnS8WXBdxP4QDD6xxL8YHVlcCEm3Y3NAyk10WeMsONFHlrQBA=="
+  "version": 20,
+  "updatedAt": "2026-12-31",
+  "items": [
+    {
+      "id": "new-year-2027-test-ne",
+      "kind": "popup",
+      "style": "picture",
+      "lang": "ne",
+      "start": "2083-09-16",
+      "end": "2083-09-17",
+      "title": {
+        "ne": "नयाँ वर्ष 2027 को हार्दिक मंगलमय शुभकामना"
+      },
+      "image": "images/banners/new-year-2027-ne.webp"
+    },
+    {
+      "id": "new-year-2027-test-en",
+      "kind": "popup",
+      "style": "picture",
+      "lang": "en",
+      "start": "2083-09-16",
+      "end": "2083-09-17",
+      "title": {
+        "en": "Happy New Year 2027"
+      },
+      "image": "images/banners/new-year-2027-en.webp"
+    }
+  ],
+  "signature": "KbaARC0z8yoCe8VTldQrQVYLrRUS9FYi+WuGupbxTy1ApBFZNb5/5MkmzXd6x3BhMXCPgIaskLNUwwYw37M3CA=="
 }
