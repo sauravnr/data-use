@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-02",
+  "version": 15,
+  "updatedAt": "2026-12-31",
   "festivals": [
     {
       "bsYear": 2081,
@@ -10806,6 +10806,16 @@
       "type": "festival",
       "holiday": false,
       "nameEn": "Gorakhkali Puja"
+    },
+    {
+      "bsYear": 2083,
+      "bsMonth": 9,
+      "bsDay": 17,
+      "name": "नयाँ वर्ष 2027",
+      "type": "festival",
+      "holiday": false,
+      "nameEn": "New Year 2027",
+      "major": true
     },
     {
       "bsYear": 2083,

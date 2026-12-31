@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-11-18",
+  "version": 8,
+  "updatedAt": "2026-12-31",
   "_note": "Image URLs are placeholders (placehold.co). thumbnail is REQUIRED (square, 400x400 final, used everywhere as thumb). hero is OPTIONAL (16:9, 1600x900 final, shown on FestivalDetailScreen — omit the key entirely for festivals where you don't want a hero). See docs/FESTIVAL-IMAGES.md.",
   "festivals": {
     "dashain": {
@@ -182,6 +182,13 @@
           "url": "https://en.wikipedia.org/wiki/Maghe_Sankranti"
         }
       ]
+    },
+    "new-year-2027": {
+      "slug": "new-year-2027",
+      "description": {
+        "ne": "ईस्वी सम्वत्को नयाँ वर्ष सुरु हुने दिन। संसारभरि उत्सव, बाजी र नयाँ संकल्पका साथ मनाइन्छ।",
+        "en": "The start of the Gregorian new year, celebrated globally with fireworks, gatherings and resolutions."
+      }
     },
     "nepali-new-year": {
       "slug": "nepali-new-year",

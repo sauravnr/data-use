@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": null,
   "observances": [
-    { "month": 1,  "day": 1,  "name": "New Year's Day",                                    "nameNe": "नयाँ वर्ष (ईस्वी)",
+    { "month": 1,  "day": 1,  "name": "New Year's Day", "since": 2028,                                    "nameNe": "नयाँ वर्ष (ईस्वी)",
       "descNe": "ईस्वी सम्वत्को नयाँ वर्ष सुरु हुने दिन। संसारभरि उत्सव, बाजी र नयाँ संकल्पका साथ मनाइन्छ।",
       "desc":   "The start of the Gregorian new year, celebrated globally with fireworks, gatherings and resolutions." },
     { "month": 1,  "day": 4,  "name": "World Braille Day",                                 "nameNe": "विश्व ब्रेल दिवस",
