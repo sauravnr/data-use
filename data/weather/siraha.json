@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-31T14:38:37Z",
-  "forecast_made_at": "2026-12-31T13:18:56Z",
+  "updated_at": "2026-12-31T17:34:50Z",
+  "forecast_made_at": "2026-12-31T17:19:22Z",
   "city_id": "siraha",
   "elevation_m": 77,
   "hourly": {
@@ -1055,7 +1055,7 @@
       22.4
     ],
     "temperature_2m_min": [
-      12.0,
+      12.6,
       11.4,
       11.1,
       11.9,

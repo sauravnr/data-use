@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-31T14:38:37Z",
-  "forecast_made_at": "2026-12-31T13:19:12Z",
+  "updated_at": "2026-12-31T17:34:49Z",
+  "forecast_made_at": "2026-12-31T13:18:51Z",
   "city_id": "nepalgunj",
   "elevation_m": 150,
   "hourly": {
@@ -1055,7 +1055,7 @@
       21.6
     ],
     "temperature_2m_min": [
-      10.8,
+      11.2,
       10.1,
       10.1,
       10.9,

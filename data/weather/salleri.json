@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-31T14:38:37Z",
-  "forecast_made_at": "2026-12-31T13:18:51Z",
+  "updated_at": "2026-12-31T17:34:50Z",
+  "forecast_made_at": "2026-12-31T17:18:49Z",
   "city_id": "salleri",
   "elevation_m": 2446,
   "hourly": {
@@ -1055,7 +1055,7 @@
       13.1
     ],
     "temperature_2m_min": [
-      -0.6,
+      -0.3,
       -1.6,
       0.3,
       2.5,

@@ -1,7 +1,7 @@
 {
   "source": "MET Norway",
-  "updated_at": "2026-12-31T14:38:37Z",
-  "forecast_made_at": "2026-12-31T13:19:12Z",
+  "updated_at": "2026-12-31T17:34:49Z",
+  "forecast_made_at": "2026-12-31T17:19:21Z",
   "city_id": "kapilvastu",
   "elevation_m": 105,
   "hourly": {
@@ -1055,7 +1055,7 @@
       21.2
     ],
     "temperature_2m_min": [
-      10.7,
+      12.1,
       10.0,
       10.2,
       11.6,
