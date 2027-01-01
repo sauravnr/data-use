@@ -1,6 +1,6 @@
 {
   "source": "NOAA AviationWeather.gov / METAR",
-  "updated_at": "2027-01-01T09:10:14Z",
+  "updated_at": "2027-01-01T09:44:37Z",
   "stations": {
     "VNKT": {
       "icao": "VNKT",
@@ -8,17 +8,17 @@
       "lat": 27.697,
       "lon": 85.359,
       "elev_m": 1334.0,
-      "observed_at": "2027-01-01T09:00:00.000Z",
+      "observed_at": "2027-01-01T09:30:00.000Z",
       "temp_c": 20.0,
-      "dewpoint_c": -3.0,
-      "wind_dir_deg": 280.0,
+      "dewpoint_c": -2.0,
+      "wind_dir_deg": 290.0,
       "wind_speed_kmh": 14.8,
       "wind_gust_kmh": null,
       "visibility_km": null,
       "pressure_hpa": 1018.0,
       "weather": null,
       "flight_category": "VFR",
-      "raw": "METAR VNKT 010900Z 28008KT 250V340 9999 FEW020 20/M03 Q1018 NOSIG"
+      "raw": "METAR VNKT 010930Z 29008KT 250V360 9999 FEW020 20/M02 Q1018 NOSIG"
     }
   }
 }
