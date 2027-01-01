@@ -8,7 +8,7 @@
         "price": "100",
         "openingDate": "2027-01-01",
         "closingDate": "2027-01-06",
-        "status": "Coming Soon",
+        "status": "Open",
         "manager": "Muktinath Capital Limited"
       },
       {
@@ -492,7 +492,7 @@
         "price": "100",
         "openingDate": "2027-01-01",
         "closingDate": "2027-01-21",
-        "status": "Coming Soon",
+        "status": "Open",
         "manager": "NIMB Ace Capital Limited"
       },
       {
@@ -1746,5 +1746,5 @@
     ]
   },
   "source": "ShareSansar",
-  "updated_at": "2026-12-31T22:52:59Z"
+  "updated_at": "2027-01-01T04:12:16Z"
 }

@@ -1,5 +1,28 @@
 {
   "source": "CDSC",
-  "updated_at": "2026-12-31T22:53:01Z",
-  "data": []
+  "updated_at": "2027-01-01T04:12:18Z",
+  "data": [
+    {
+      "company": "Kantipur Pharmaceuticals  Lab Limited - KPLL (IPO - For General Public)",
+      "manager": "MUKTINATH CAPITAL LIMITED",
+      "units": "900000",
+      "applicants": "33502",
+      "appliedUnits": "369400",
+      "amount": "36940000",
+      "openingDate": "2027-01-01",
+      "closingDate": "2027-01-06",
+      "lastUpdate": "2027-01-01 09:15:09"
+    },
+    {
+      "company": "NIC ASIA BANK LIMITED - NICA (RESERVED - RIGHT SHARE)",
+      "manager": "NIMB ACE CAPITAL LIMITED",
+      "units": "36548023",
+      "applicants": "265",
+      "appliedUnits": "60910",
+      "amount": "6091000",
+      "openingDate": "2027-01-01",
+      "closingDate": "2027-01-21",
+      "lastUpdate": "2027-01-01 09:15:09"
+    }
+  ]
 }
