@@ -1,7 +1,7 @@
 {
   "source": "sharesansar:sectorwise+today-share-price",
-  "updated_at": "2027-01-01T09:09:33Z",
-  "count": 493,
+  "updated_at": "2027-01-02T08:43:48Z",
+  "count": 495,
   "data": {
     "ACLBSL": "Microfinance",
     "ACLBSLP": "Promoter Shares",
@@ -107,6 +107,7 @@
     "GLH": "Hydropower",
     "GMFBS": "Microfinance",
     "GMFIL": "Finance Companies",
+    "GMFILP": "Promoter Shares",
     "GMLI": "Life Insurance",
     "GRDBL": "Development Banks",
     "GRDBLP": "Promoter Shares",
@@ -285,6 +286,7 @@
     "NIFRAGED": "Hydropower",
     "NIL": "Non-Life Insurance",
     "NILP": "Promoter Shares",
+    "NILPO": "Promoter Shares",
     "NIMB": "Commercial Banks",
     "NIMBD90": "Others",
     "NIMBPO": "Promoter Shares",
